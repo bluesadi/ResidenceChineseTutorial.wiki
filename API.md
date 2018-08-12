@@ -65,7 +65,7 @@ public class MyListener extends CustomEventListener {
 ```java
 getServer().getPluginManager().registerEvent(Event.Type.CUSTOM_EVENT, myListener, Priority.Normal, this);
 ```
-现在你可以开始监听Residence的事件了!
+现在你可以开始监听Residence的事件了!<br/>
 **Residence事件一览:** <br/>
 * ResidenceCommandEvent - 当玩家使用Residence插件的指令时触发该事件。
 * ResidenceFlagChangeEvent - 当一个领地的标志(flag)被改变的时候触发该事件。 (Cancellable)
