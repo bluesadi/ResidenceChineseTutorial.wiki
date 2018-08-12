@@ -3,12 +3,12 @@ Residence最新的开发版本包括一个开发者API，其形式是能够添�
 ### 添加你自己的标志
 在阅读以下教程之前，我默认你对Bukkit的开发、如何添加依赖jar文件以及如何使用Bukkit提供的Listener类已经相当熟悉。<br/>
 为了开始这个教程，假设我现在正在为Residence添加一个“build”标志。<br/>
-**第一步:**首先，将Residence.jar作为你插件的依赖文件。<br/>
-**第二步:**现在你需要告诉Residence:"build"是一个有效的标志,我们可以通过FlagPermissions类来达成这个目的:
+**第一步:** 首先，将Residence.jar作为你插件的依赖文件。<br/>
+**第二步:** 现在你需要告诉Residence:"build"是一个有效的标志,我们可以通过FlagPermissions类来达成这个目的:
 ```java
 FlagPermissions.addFlag("build");
 ```
-**第三步:**现在我们需要真正执行这个标志了。为了添加“build”标志，我们需要将代码添加到一个名为onBlockPlace（）的Bukkit监听器方法中。首先，我们需要确定所放置的方块是否在领地内。我们可以通过尝试在方块放置位置获取有效的ClaimedResidence对象来实现：
+**第三步:** 现在我们需要真正执行这个标志了。为了添加“build”标志，我们需要将代码添加到一个名为onBlockPlace（）的Bukkit监听器方法中。首先，我们需要确定所放置的方块是否在领地内。我们可以通过尝试在方块放置位置获取有效的ClaimedResidence对象来实现：
 ```java
 Location loc = event.getBlock().getLocation();
 ClaimedResidence res = Residence.getResidenceManager().getByLoc(loc);
@@ -21,3 +21,16 @@ if(res!=null)
 ```java
 ResidencePermissions perms = res.getPermisssions();
 ```
+现在我们需要检查该领地是否允许放置方块，如果不允许，那么我们需要取消这个事件
+```java
+String playerName = event.getPlayer().getName();
+```
+```java
+boolean defaultValue = true;
+
+boolean hasPermission = perms.playerHas(playerName, "build", defaultValue);
+
+if(!hasPermission)
+ event.setCancelled(true);
+```
+**第四步（可选）：** 
