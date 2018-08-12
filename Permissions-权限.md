@@ -4,9 +4,9 @@
 如果玩家拥有residence拥有 residence.* 权限,则等同于拥有所有以residence开头的权限。<br/>
 如果玩家拥有 -residence.admin.* 将不能使用任何管理员命令。<br/>
 
-**residence.group.[groupname]** - defines players residence group from groups.yml file.
-**residence.command.[commandName]** - allows usage of particular command. By default access to all residence commands are given to all players. Negating a permission, placing a dash (-) before the permission) prevents players from using that command.
-**residence.command.list.others** - allows player to see other player residence list.
+**residence.group.[groupname]** - 定义玩家所在的Residence权限组。
+**residence.command.[commandName]** - 允许玩家使用某个特定的指令，默认允许玩家使用Residence所有非管理员指令。在权限前加上负号则代表禁止玩家使用某指令。
+**residence.command.list.others** - 允许玩家查看其他玩家的领地列表。
 **residence.flag.[flag]** - allows player to use particular flag even if its disabled in flag.yml file.
 **residence.worldguard.[worldRegionName]** - allows creating residence intercepting with defined worldguard region.
 **residence.max.subzones.[number]** - defines the maximum subzones a player can have.
