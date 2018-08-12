@@ -119,7 +119,7 @@ depend: [Residence]
 ```
 即可
 ### 手动启动Residence(译者注:请使用上面的方法保证Residence在你的插件之前启动)
-如果的的插件名称以“R”之前的字母开头，那么你的插件很可能会在Residence之前启动。如果你需要立即使用Residence的方法，这可能导致很糟糕的结果，因为Residence尚未完全初始化。为了安全起见，你可能希望包含代码以检查Residence是否存在并已启动。你可以使用此代码段执行此操作：
+如果你的插件名称以“R”之前的字母开头，那么你的插件很可能会在Residence之前启动。如果你需要立即使用Residence的方法，这可能导致很糟糕的结果，因为Residence尚未完全初始化。为了安全起见，你需要检查Residence是否存在并已启动:
 ```java
 PluginManager pm = getServer().getPluginManager();
 Plugin p = pm.getPlugin("Residence");
