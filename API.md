@@ -1,8 +1,8 @@
 ### 开发者API
-Residence最新的开发版本包括一个开发者API，其功能是能够添加和处理你自己的标志(flags)，以及支持一些自定义Bukkit事件。我将会在该教程为Residence附属插件的开发者提供更多帮助。此外，如果你需要一个Residence的API目前还不提供的函数，请将你的需求发布至Residence在SpigotMC上的帖子，我将会尝试添加它。你可以在下载界面找到你所需要的文件。
+Residence最新的开发版本包括一个开发者API，其功能是能够添加和处理你自己的标志(flags)，以及支持一些自定义Bukkit事件。该教程会给Residence附属插件的开发者提供更多帮助。此外，如果你需要一个Residence的API目前还不提供的函数，请将你的需求发布至Residence在SpigotMC上的帖子。你可以在下载界面找到你所需要的文件。
 ### 添加你自己的标志
-在阅读以下教程之前，我默认你对Bukkit的开发、如何添加依赖jar文件以及如何使用Bukkit提供的Listener类已经相当熟悉。<br/>
-为了开始这个教程，假设我现在正在为Residence添加一个“build”标志。<br/>
+在阅读以下教程之前，该教程默认你对Bukkit的开发、如何添加依赖jar文件以及如何使用Bukkit提供的Listener类已经相当熟悉。<br/>
+为了开始这个教程，假设你现在正在为Residence添加一个“build”标志。<br/>
 **第一步:** 首先，将Residence.jar作为你插件的依赖文件。<br/>
 **第二步:** 现在你需要告诉Residence:"build"是一个有效的标志,我们可以通过FlagPermissions类来达成这个目的:
 ```java
