@@ -76,7 +76,7 @@ getServer().getPluginManager().registerEvent(Event.Type.CUSTOM_EVENT, myListener
 * ResidenceCreationEvent - 当一个新的领地被创建时触发该事件。 (Cancellable)
 * ResidenceDeleteEvent - 当一个领地被删除时触发该事件。 (Cancellable)
 * ResidenceRentEvent - 当一个领地被租借时触发该事件。 (Cancellable)
-  后续也可能会添加更多事件。
+后续也可能会添加更多事件。<br/>
 为了判断你在CustomEventListener类中所监听到的Event对象，你需要使用java中的instance关键字对对象的类型进行检查:
 ```java
 if(event instanceof ResidenceCommandEvent)
