@@ -1,8 +1,8 @@
 ## Permissions
-以下列表所包含的权限，将会允许拥有该权限的玩家使用对应的插件功能。
-比如，玩家bluesadi拥有 residence.command.list.others 权限，他就可以输入 /res listall 指令查看所有玩家的领地。
-如果玩家拥有residence拥有 residence.* 权限,则等同于拥有所有以residence开头的权限。
-如果玩家拥有 -residence.admin.* 将不能使用任何管理员命令。
+以下列表所包含的权限，将会允许拥有该权限的玩家使用对应的插件功能。<br/>
+比如，玩家bluesadi拥有 residence.command.list.others 权限，他就可以输入 /res listall 指令查看所有玩家的领地。<br/>
+如果玩家拥有residence拥有 residence.* 权限,则等同于拥有所有以residence开头的权限。<br/>
+如果玩家拥有 -residence.admin.* 将不能使用任何管理员命令。<br/>
 
 **residence.group.[groupname]** - defines players residence group from groups.yml file.
 **residence.command.[commandName]** - allows usage of particular command. By default access to all residence commands are given to all players. Negating a permission, placing a dash (-) before the permission) prevents players from using that command.
