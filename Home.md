@@ -1,1 +1,1 @@
-Welcome to the ResidenceChineseTutorial wiki!
+![](https://i.loli.net/2018/08/12/5b6f93c8d0090.png)
