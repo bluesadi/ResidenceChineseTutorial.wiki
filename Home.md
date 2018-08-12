@@ -11,4 +11,4 @@ Welcome to Residence Wiki in Chinese simplified！<br/>
 The Wiki was translated by Japerz and bluesadi.<br/>
 Do not redistribute without permission!<br/>
 Original Wiki Page:https://github.com/Zrips/Residence/wiki<br/>
-Go Homepage:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页</br>
+Go Homepage:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页<br/>
