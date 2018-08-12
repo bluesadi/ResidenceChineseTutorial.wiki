@@ -21,7 +21,7 @@ if(res!=null)
 ```java
 ResidencePermissions perms = res.getPermisssions();
 ```
-现在我们需要检查该领地是否允许放置方块，如果不允许，那么我们需要取消这个事件
+现在我们需要检查该领地是否允许放置方块，如果不允许，那么我们就取消这个事件
 ```java
 String playerName = event.getPlayer().getName();
 ```
@@ -33,4 +33,15 @@ boolean hasPermission = perms.playerHas(playerName, "build", defaultValue);
 if(!hasPermission)
  event.setCancelled(true);
 ```
-**第四步（可选）：** 
+**第四步（可选）：** 如果你想让你的标志在整个世界有效（当不在领地内时），我们可以在res == null时进行不同的检查。首先，我们需要获取世界的权限列表（World permissions list）：
+```java
+String worldName = event.getBlock().getWorld().getName();
+FlagPermissions perms = Residence.getWorldPermisssions(worldName);
+```
+然后使用与第三步中相同的方法playerHas()来检查这个标志：
+```java
+boolean hasPermission = perms.playerHas(playerName, "build", defaultValue);
+
+if(!hasPermission)
+  event.setCancelled(true);
+```
