@@ -7,9 +7,9 @@
 **residence.group.[groupname]** - 定义玩家所在的Residence权限组。<br/>
 **residence.command.[commandName]** - 允许玩家使用某个特定的指令，默认允许玩家使用Residence所有非管理员指令。在权限前加上负号则代表禁止玩家使用某指令。<br/>
 **residence.command.list.others** - 允许玩家查看其他玩家的领地列表。<br/>
-**residence.flag.[flag]** - allows player to use particular flag even if its disabled in flag.yml file.<br/>
+**residence.flag.[flag]** - 允许玩家使用某个已经关闭的标志(flag)<br/>
 **residence.worldguard.[worldRegionName]** - allows creating residence intercepting with defined worldguard region.<br/>
-**residence.max.subzones.[number]** - defines the maximum subzones a player can have.<br/>
+**residence.max.subzones.[number]** - 定义玩家最大拥有的领地数量。<br/>
 **residence.max.subzonedepth.[number]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.<br/>
 residence.max.rents.[number] - defines the maximum number of rented places a player can have.
 residence.max.res.[number] - defines the maximum number of residences a player can have.
