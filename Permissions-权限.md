@@ -4,13 +4,13 @@
 如果玩家拥有residence拥有 residence.* 权限,则等同于拥有所有以residence开头的权限。<br/>
 如果玩家拥有 -residence.admin.* 将不能使用任何管理员命令。<br/>
 
-**residence.group.[groupname]** - 定义玩家所在的Residence权限组。
-**residence.command.[commandName]** - 允许玩家使用某个特定的指令，默认允许玩家使用Residence所有非管理员指令。在权限前加上负号则代表禁止玩家使用某指令。
-**residence.command.list.others** - 允许玩家查看其他玩家的领地列表。
-**residence.flag.[flag]** - allows player to use particular flag even if its disabled in flag.yml file.
-**residence.worldguard.[worldRegionName]** - allows creating residence intercepting with defined worldguard region.
-**residence.max.subzones.[number]** - defines the maximum subzones a player can have.
-**residence.max.subzonedepth.[number]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.
+**residence.group.[groupname]** - 定义玩家所在的Residence权限组。<br/>
+**residence.command.[commandName]** - 允许玩家使用某个特定的指令，默认允许玩家使用Residence所有非管理员指令。在权限前加上负号则代表禁止玩家使用某指令。<br/>
+**residence.command.list.others** - 允许玩家查看其他玩家的领地列表。<br/>
+**residence.flag.[flag]** - allows player to use particular flag even if its disabled in flag.yml file.<br/>
+**residence.worldguard.[worldRegionName]** - allows creating residence intercepting with defined worldguard region.<br/>
+**residence.max.subzones.[number]** - defines the maximum subzones a player can have.<br/>
+**residence.max.subzonedepth.[number]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.<br/>
 residence.max.rents.[number] - defines the maximum number of rented places a player can have.
 residence.max.res.[number] - defines the maximum number of residences a player can have.
 residence.max.res.unlimited - (OP) allows to have unlimited residences residence.max.rents.unlimited - (OP) allows to have unlimited rents residence.max.subzones.unlimited - (OP) allows to have unlimited subzones residence.max.subzonedepth.unlimited - (OP) allows to have unlimited subzonedepth residence.buy - allows a player to buy a residence (optional if group does not have CanBuy: true).
