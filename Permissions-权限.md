@@ -9,42 +9,53 @@
 **residence.command.list.others** - 允许玩家查看其他玩家的领地列表。<br/>
 **residence.flag.[flag]** - 允许玩家使用某个已经关闭的标志(flag)<br/>
 **residence.worldguard.[worldRegionName]** - 允许在WorldGuard区域内创建领地。<br/>
-**residence.max.subzones.[number]** - 定义玩家最大拥有的子领地数量。<br/>
-**residence.max.subzonedepth.[number]** - defines the maximum depth players are allowed to be in a residence subzone. This setting could allow players at level 60 (y) and still have other levels below it, but restricting access.<br/>
-residence.max.rents.[number] - defines the maximum number of rented places a player can have.
-residence.max.res.[number] - defines the maximum number of residences a player can have.
-residence.max.res.unlimited - (OP) allows to have unlimited residences residence.max.rents.unlimited - (OP) allows to have unlimited rents residence.max.subzones.unlimited - (OP) allows to have unlimited subzones residence.max.subzonedepth.unlimited - (OP) allows to have unlimited subzonedepth residence.buy - allows a player to buy a residence (optional if group does not have CanBuy: true).
-residence.sell - allows a player to sell a residence (optional if group does not have CanSell: true).
-residence.admin - (OP) grants access to /resadmin commands. The resadmin commands should be reserved for administrators.
-residence.topadmin - (OP) grants access to /resreload and /resload commands to reload configuration changes.
-residence.admin.tp - (OP) overrides the tp flag.
-residence.admin.move - (OP) override the move flag.
-residence.create - (Default) grants access to create residences.
-residence.select - (Default) grants access to select an area to make residences.
-residence.nofly.bypass - (OP) Bypasses nofly in residence.
-residence.itempickup.bypass - (OP) Bypasses itempickup protection in residence. residence.delete - (Default) allows deleting a residence you own.
-residence.delete.subzone - (Default) allows deleting a subzone you own.
-residence.rename - (Default) Allows renaming residences.
-residence.create.subzone - (Default) allows creating subzone in a residence/subzone you own.
-residence.expand - (Default) allows expanding a residence you own.
-residence.expand.subzone - (Default) allows expanding a subzone you own.
-residence.contract - (Default) allows contracting/shrinking a residence you own.
-residence.contract.subzone - (Default) allows contracting/shrinking a subzone you own.
-residence.resize - (Default) allows resizing a residence you own.
-residence.versioncheck - (OP) displays notice if a new version exists after connecting.
-residence.nofly.bypass - (OP) Bypasses nofly flag in residence.
-residence.flag.command.bypass - (OP) Bypasses command flag in residence.
-residence.select.auto.others - (OP) Allows turning on auto selection for other players.
-residence.chatcolor - (Default) Allows changing a residence chat color.
-residence.chatprefix - (OP) Allows changing a residence chat prefix.
-residence.chatkick - (Default) Allows kicking players from a residence chat.
-residence.compass - (Default) Allows setting compass pointer to a residence.
-residence.randomtp - (Default) Allows using the /res rt command to random teleport to another location in the world.
-residence.bypass.build - Bypasses build false flag.
-residence.bypass.destroy - Bypasses destroy false flag.
-residence.bypass.ignorey - Bypassess ignoreY setting in config.yml file and allows player to select a custom area.
-residence.bypass.ignoreyinsubzone - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.
-residence.backup - allows to setting the backup flag.
-residence.cleanbypass - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.
-residence.market.evict - allows evicting players from a residence by force.
-residence.tpdelaybypass - allows to bypass tp delay to residence residence.randomtp.delaybypass - allows to bypass random tp delay residence.randomtp.cooldownbypass - allows to bypass random tp cooldown residence.command.message.enter - allows to modify enter message residence.command.message.leave - allows to modify leave message residence.command.message.enter.remove - allows toremove enter message residence.command.message.leave.remove - allows to remove leave meesage
+**residence.max.subzones.[number]** - 定义玩家可拥有的最大子领地数量。<br/>
+**residence.max.subzonedepth.[number]** - 定义玩家创建的子领地的最大深度。<br/>
+**residence.max.rents.[number]** - 定义玩家可拥有的最大租借领地的数量。<br/>
+**residence.max.res.[number]** - 定义玩家可拥有的最大领地数量。<br/>
+**residence.max.res.unlimited** - (OP) 允许玩家拥有无限个领地。<br/>
+**residence.max.rents.unlimited** - (OP) 允许玩家拥有无限个租用的领地。<br/>
+**residence.max.subzones.unlimited** - (OP) 允许玩家拥有无限个子领地。<br/>
+**residence.max.subzonedepth.unlimited** - (OP) 允许玩家的子领地不限制最大深度。<br/>
+**residence.buy** - 允许玩家购买领地。 (optional if group does not have CanBuy: true).<br/>
+**residence.sell** - 允许玩家出售领地。 (optional if group does not have CanSell: true).<br/>
+**residence.admin** - (OP) 管理员权限，可以使用 /resadmin 指令.<br/>
+**residence.topadmin** - (OP) 最高管理员权限，可以使用 /resreload 和 /resload 指令重载插件。<br/>
+**residence.admin.tp** - (OP) overrides the tp flag.<br/>
+**residence.admin.move** - (OP) override the move flag.<br/>
+**residence.create** - (Default) 允许玩家创建领地。<br/>
+**residence.select** - (Default) 允许玩家选择区域。<br/>
+**residence.nofly.bypass** - (OP) 无视禁止飞行。<br/>
+**residence.itempickup.bypass** - (OP) 无视领地的掉落保护。 <br/>
+**residence.delete** - (Default) 允许删除你自己的领地。<br/>
+**residence.delete.subzone** - (Default) 允许删除你自己的子领地。<br/>
+**residence.rename** - (Default) 允许为领地改名。<br/>
+**residence.create.subzone** - (Default) 允许创建子领地。<br/>
+**residence.expand** - (Default) 允许扩张领地。<br/>
+**residence.expand.subzone** - (Default) 允许扩张子领地。<br/>
+**residence.contract** - (Default) allows contracting/shrinking a residence you own.<br/>
+**residence.contract.subzone** - (Default) allows contracting/shrinking a subzone you own.<br/>
+**residence.resize** - (Default) allows resizing a residence you own.<br/>
+**residence.versioncheck** - (OP) displays notice if a new version exists after connecting.<br/>
+**residence.nofly.bypass** - (OP) Bypasses nofly flag in residence.<br/>
+**residence.flag.command.bypass** - (OP) Bypasses command flag in residence.<br/>
+**residence.select.auto.others** - (OP) Allows turning on auto selection for other players.<br/>
+**residence.chatcolor** - (Default) Allows changing a residence chat color.<br/>
+**residence.chatprefix** - (OP) Allows changing a residence chat prefix.<br/>
+**residence.chatkick** - (Default) Allows kicking players from a residence chat.<br/>
+**residence.compass** - (Default) Allows setting compass pointer to a residence.<br/>
+**residence.randomtp** - (Default) Allows using the /res rt command to random teleport to another location in the world.<br/>
+**residence.bypass.build** - Bypasses build false flag.<br/>
+**residence.bypass.destroy** - Bypasses destroy false flag.<br/>
+**residence.bypass.ignorey** - Bypassess ignoreY setting in config.yml file and allows player to select a custom area.<br/>
+**residence.bypass.ignoreyinsubzone** - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.<br/>
+**residence.backup** - allows to setting the backup flag.<br/>
+**residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.<br/>
+**residence.market.evict** - allows evicting players from a residence by force.<br/>
+**residence.tpdelaybypass** - allows to bypass tp delay to residence<br/>
+**residence.randomtp.delaybypass** - allows to bypass random tp delay<br/>
+**residence.randomtp.cooldownbypass** - allows to bypass random tp cooldown <br/>
+**residence.command.message.enter** - allows to modify enter message <br/>
+**residence.command.message.leave** - allows to modify leave message <br/>
+**residence.command.message.enter.remove** - allows toremove enter message <br/>
+**residence.command.message.leave.remove** - allows to remove leave meesage<br/>
