@@ -21,8 +21,8 @@
 **residence.sell** - 允许玩家出售领地。 (optional if group does not have CanSell: true).<br/>
 **residence.admin** - (OP) 管理员权限，可以使用 /resadmin 指令.<br/>
 **residence.topadmin** - (OP) 最高管理员权限，可以使用 /resreload 和 /resload 指令重载插件。<br/>
-**residence.admin.tp** - (OP) overrides the tp flag.<br/>
-**residence.admin.move** - (OP) override the move flag.<br/>
+**residence.admin.tp** - (OP) 无视TP权限。<br/>
+**residence.admin.move** - (OP) 无视移动权限。<br/>
 **residence.create** - (Default) 允许玩家创建领地。<br/>
 **residence.select** - (Default) 允许玩家选择区域。<br/>
 **residence.nofly.bypass** - (OP) 无视禁止飞行。<br/>
@@ -33,29 +33,29 @@
 **residence.create.subzone** - (Default) 允许创建子领地。<br/>
 **residence.expand** - (Default) 允许扩张领地。<br/>
 **residence.expand.subzone** - (Default) 允许扩张子领地。<br/>
-**residence.contract** - (Default) allows contracting/shrinking a residence you own.<br/>
-**residence.contract.subzone** - (Default) allows contracting/shrinking a subzone you own.<br/>
-**residence.resize** - (Default) allows resizing a residence you own.<br/>
-**residence.versioncheck** - (OP) displays notice if a new version exists after connecting.<br/>
-**residence.nofly.bypass** - (OP) Bypasses nofly flag in residence.<br/>
-**residence.flag.command.bypass** - (OP) Bypasses command flag in residence.<br/>
-**residence.select.auto.others** - (OP) Allows turning on auto selection for other players.<br/>
-**residence.chatcolor** - (Default) Allows changing a residence chat color.<br/>
-**residence.chatprefix** - (OP) Allows changing a residence chat prefix.<br/>
-**residence.chatkick** - (Default) Allows kicking players from a residence chat.<br/>
-**residence.compass** - (Default) Allows setting compass pointer to a residence.<br/>
-**residence.randomtp** - (Default) Allows using the /res rt command to random teleport to another location in the world.<br/>
-**residence.bypass.build** - Bypasses build false flag.<br/>
-**residence.bypass.destroy** - Bypasses destroy false flag.<br/>
-**residence.bypass.ignorey** - Bypassess ignoreY setting in config.yml file and allows player to select a custom area.<br/>
-**residence.bypass.ignoreyinsubzone** - Bypassess IgnoreYInSubzone setting in config.yml file and allows player to select a custom area inside existing residence.<br/>
-**residence.backup** - allows to setting the backup flag.<br/>
-**residence.cleanbypass** - prevents players residence being removed on automatic cleaning when player has not logged in for xx days.<br/>
-**residence.market.evict** - allows evicting players from a residence by force.<br/>
-**residence.tpdelaybypass** - allows to bypass tp delay to residence<br/>
-**residence.randomtp.delaybypass** - allows to bypass random tp delay<br/>
-**residence.randomtp.cooldownbypass** - allows to bypass random tp cooldown <br/>
-**residence.command.message.enter** - allows to modify enter message <br/>
-**residence.command.message.leave** - allows to modify leave message <br/>
-**residence.command.message.enter.remove** - allows toremove enter message <br/>
-**residence.command.message.leave.remove** - allows to remove leave meesage<br/>
+**residence.contract** - (Default) 允许合并自己的领地。<br/>
+**residence.contract.subzone** - (Default) 允许合并自己的子领地。<br/>
+**residence.resize** - (Default) 允许重新设置领地的大小。<br/>
+**residence.versioncheck** - (OP) 允许接收插件更新检查。<br/>
+**residence.nofly.bypass** - (OP) 无视领地禁止飞行设置。<br/>
+**residence.flag.command.bypass** - (OP) 无视领地禁止输入指令设置。<br/>
+**residence.select.auto.others** - (OP) 允许为其他玩家启用自动选择。<br/>
+**residence.chatcolor** - (Default) 允许改变在领地聊天中的聊天字体颜色。<br/>
+**residence.chatprefix** - (OP) 允许改变在领地聊天中的聊天前缀。<br/>
+**residence.chatkick** - (Default) 允许将一个玩家提出领地聊天。<br/>
+**residence.compass** - (Default) 允许设置指南针指向一个领地。<br/>
+**residence.randomtp** - (Default) 允许在领地内使用 /res rt 指令进行随机传送。<br/>
+**residence.bypass.build** - 无视领地禁止放置方块设置。<br/>
+**residence.bypass.destroy** - 无视领地禁止破坏方块设置。<br/>
+**residence.bypass.ignorey** - 无视领地高度(y坐标)限制。<br/>
+**residence.bypass.ignoreyinsubzone** - 允许无视子领地高度(y坐标)限制。<br/>
+**residence.backup** - 允许使用flag：backup。<br/>
+**residence.cleanbypass** - 防止玩家的领地因长时间未登录游戏而被自动清除。<br/>
+**residence.market.evict** - 允许通过武力将玩家驱逐出领地。<br/>
+**residence.tpdelaybypass** - 无视领地传送延迟。<br/>
+**residence.randomtp.delaybypass** - 无视随机传送延迟。<br/>
+**residence.randomtp.cooldownbypass** - 无视随机传送冷却。<br/>
+**residence.command.message.enter** - 允许修改进入领地时发送的信息。 <br/>
+**residence.command.message.leave** - 允许修改离开领地时发送的信息。 <br/>
+**residence.command.message.enter.remove** - 允许删除进入领地时发送的信息。 <br/>
+**residence.command.message.leave.remove** - 允许删除离开领地时发送的信息。<br/>
