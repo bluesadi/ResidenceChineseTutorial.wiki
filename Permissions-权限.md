@@ -3,6 +3,7 @@
 比如，玩家bluesadi拥有 residence.command.list.others 权限，他就可以输入 /res listall 指令查看所有玩家的领地。<br/>
 如果玩家拥有residence拥有 residence.* 权限,则等同于拥有所有以residence开头的权限。<br/>
 如果玩家拥有 -residence.admin.* 将不能使用任何管理员命令。<br/>
+译者注:权限名后标记了(Default)的为玩家默认拥有的权限，标记了(OP)的为OP默认拥有的权限，其他为需要手动添加的权限。
 
 **residence.group.[groupname]** - 定义玩家所在的Residence权限组。<br/>
 **residence.command.[commandName]** - 允许玩家使用某个特定的指令，默认允许玩家使用Residence所有非管理员指令。在权限前加上负号则代表禁止玩家使用某指令。<br/>
