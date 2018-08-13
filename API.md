@@ -1,5 +1,5 @@
 ### 开发者API
-Residence最新的开发版本包括一个开发者API，其功能是能够添加和处理你自己的标志(flags)，以及支持一些自定义Bukkit事件。该教程会给Residence附属插件的开发者提供更多帮助。此外，如果你需要一个Residence的API目前还不提供的函数，请将你的需求发布至Residence在SpigotMC上的帖子。你可以在下载界面找到你所需要的文件。
+Residence最新的开发版本包括一个开发者API，其功能是能够添加和处理你自己的标志(flags)，以及支持一些自定义Bukkit事件。该教程会给Residence附属插件的开发者提供更多帮助。此外，如果你需要Residence的API目前还不提供的函数，请将你的需求发布至Residence在SpigotMC上的帖子。你可以在下载界面找到你所需要的文件。
 ### 添加你自己的标志
 在阅读以下教程之前，该教程默认你对Bukkit的开发、如何添加依赖jar文件以及如何使用Bukkit提供的Listener类已经相当熟悉。<br/>
 为了开始这个教程，假设你现在正在为Residence添加一个“build”标志。<br/>
