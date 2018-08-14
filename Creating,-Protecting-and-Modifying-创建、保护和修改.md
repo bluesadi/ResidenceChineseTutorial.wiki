@@ -9,7 +9,7 @@
 * \<residence> - 代表你想要编辑的领地的名称。
 * \<player> - 代表你想要操作的玩家的名称。
 * \<group> - 代表你想要操作的权限组的名称。
-* \<flag> - 代表你想要使用的标志(flag)的名称。
+* \<flag> - 代表你想要操作的标志(flag)的名称。
 * \<true/false/remove> - 可以设置为true或者false,改变一个flag的生效状态。False代表禁用, True代表启用。
   * True = 将会允许某个事件生效，比如如果fire标志为true,火焰就可以扩散。如果build标志为true,玩家就可以在领地上放置方块。
   * False = 将会禁止某个事件生效，比如如果pvp标志为false,玩家就不能互相攻击。
