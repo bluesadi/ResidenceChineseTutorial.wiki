@@ -5,3 +5,13 @@
 * 如果你想将领地的高度扩大为天空至基岩(即无限高度), 输入 /res select vert 指令。
 * 你也可以通过朝向你想扩张的方向并输入 /res select expand 指令进行扩张。
 * 当你完成了所有设置时, 输入 /res create 指令创建你的领地。
+### 说明: For the purpose of this explanation:
+* \<residence> - 代表你想要编辑的领地的名称。
+* \<player> - 代表你想要操作的玩家的名称。
+* \<group> - 代表你想要操作的权限组的名称。
+* \<flag> - 代表你想要使用的标志(flag)的名称。
+* \<true/false/remove> - 可以设置为true或者false,改变一个flag的生效状态。False代表禁用, True代表启用。
+  * True = 将会允许某个事件生效，比如如果fire标志为true,火焰就可以扩散。如果build标志为true,玩家就可以在领地上放置方块。
+  * False = 将会禁止某个事件生效，比如如果pvp标志为false,玩家就不能互相攻击。
+  * Remove = 将会将这个flag移除出领地或者玩家的设置。
+### Flag Explanation:
