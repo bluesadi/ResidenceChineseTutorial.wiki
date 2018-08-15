@@ -1,16 +1,16 @@
-<h1><b>Flag Default Settings and Behavior</b></h1>
+<h1><b>标志的默认设置和行为</b></h1>
 <table border="1" width="100%" align="center">
 <tr>
-<td align="left"><b>The Flag for</b></td>
-<td align="center"><b>Defaults to</b></td>
-<td align="center"><b>When set to</b></td>
-<td align="left"><b>And then</b></td>
+<td align="left"><b>标志</b></td>
+<td align="center"><b>默认</b></td>
+<td align="center"><b>当设为</b></td>
+<td align="left"><b>会发生</b></td>
 </tr>
 <tr>
 <td align="left"><b>admin</b></td>
-<td align="center">TRUE</td>
-<td align="center">true or removed</td>
-<td align="left">grants a player <b>/resadmin</b> permission to change flags on any residence</td>
+<td align="center">开启</td>
+<td align="center">开启或移除</td>
+<td align="left">授予玩家使用 <b>/resadmin</b>的权限来控制所有领地以及领地的标志</td>
 </tr>
 <tr>
 <td align="left"><b>anvilbreak</b></td>
