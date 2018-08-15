@@ -34,7 +34,7 @@
 
 * \<cake> - 允许或禁止玩家吃蛋糕。
 
-* \<craft> - Gives table, enchant, brew flags.
+* \<craft> - 提供:table, enchant, brew权限.
 
 * \<container> - 控制使用任何与GUI界面有关的物品的能力，包括：箱子，发射器，熔炉，还有唱片机。 True =允许使用，false =禁止使用。
 * \<creeper> - 控制苦力怕爆炸。True=苦力怕爆炸并且会破坏地形，False=苦力怕不会对玩家或方块造成伤害。不会阻止苦力怕生成。
@@ -63,46 +63,46 @@
 
 * \<leash> - 允许或禁止拴绳。
 
-* \<lever> - Allows or denys players to use levers.
+* \<lever> - 允许或禁止玩家使用拉杆。
 
-* \<monsters> - Controls monsters spawning. True = allows spawning, false = prevents spawning. Includes external commands such as /spawnmob. Monsters include: Creeper, Giant, Monster (Human mob/Steve), Skeleton, Spider, (Pig)Zombie.
+* \<monsters> - 控制怪物生成。 True =允许生成，false =防止生成。包括外部命令，例如/spawnmob。怪物包括：苦力怕，巨人，骷髅，蜘蛛，僵尸(猪人)。
 
-* \<mobkilling> - Allows or denys mob killing.
 
-* \<move> - Controls whether player/group can move inside the residence. True = normal movement, false = denies entry.
+* \<mobkilling> - 允许或禁止杀死怪物。
 
-* \<note> - Allows or denys players to use note blocks.
+* \<move> - 控制玩家或权限组是否可以在领地内移动。 True =允许移动，false =禁止移动。
 
-* \<nofly> - Allows or denys fly in residence. Overrides with residence.fly.override permission node.
+* \<note> - 允许或禁止玩家使用音符盒。
 
-* \<place> - Allows or denys only placement of blocks, overrides the build flag.
+* \<nofly> - 允许或禁止在领地内飞行。覆盖residence.fly.override权限节点。
 
-* \<piston> - Controls use of pistons. True = pistons operate normally, false = pistons do not change state. Does not control placing or breaking pistons.
+* \<place> - 允许或禁止方块的放置，覆盖build标志。
 
-* \<pvp> - Controls PVP. True = designates PVP arena, false = players cannot attack other players or tamed wolves in the residence.
+* \<piston> - 允许或禁止使用活塞。 True =允许使用，false =禁止活塞移动。不控制放置或破坏活塞。
 
-* \<pressure> - Allows or denys players to use pressure plates.
+* \<pvp> - 控制PVP。 True =允许PVP，false =玩家不能攻击其他玩家或驯服的狼。
 
-* \<redstone> - Gives lever, diode, button, pressure, note flags.
+* \<pressure> - 允许或禁止玩家使用压力板。
 
-* \<subzone> - Controls ability to make subzones. True = allowed, false = disallowed. Defaults to false. If set on a residence, allows or disallows subzones of the residence.
+* \<redstone> - 提供lever, diode, button, pressure, note权限。
 
-* \<shear> - Allows or denys sheep shear.
+* \<subzone> - 允许或禁止创建子领地。 True =允许，false =不允许。默认为false。
 
-* \<table> - Allows or denys players to use workbenches.
+* \<shear> - 允许或禁止剪羊毛。
+* \<table> - 允许或禁止玩家使用工作台。
 
-* \<tnt> - Controls TNT explosions. True = TNT explodes and damages as normal, false = TNT does no damage to players or blocks. Does not prevent TNT placing or breaking.
+* \<tnt> - 控制TNT爆炸。True= TNT会爆炸且会破坏方块，False= TNT不会对玩家或方块造成伤害。不阻止TNT放置或破坏。
 
-* \<trusted> - Adds player as friend to residence and adds flags: use, tp, build, container, bucket, move, leash, animalkilling, mobkilling, shear.
+* \<trusted> - 将玩家添加至领地的信任列表并提供以下权限：use，tp，build，container，bucket，move，leash，animalkilling，mobkilling，shear。
 
-* \<tp> - Controls teleportation in the residence. True = allows teleports, false = prevents teleports.
+* \<tp> - 控制领地中的传送。 True =允许传送，false =阻止传送。
 
-* \<use> - Controls ability to use/access objects in the residence. True = normal server rules, false = denies usage. This includes doors, chests, furnaces, dispensers, levers etc. Overrides 'container' if applicable.
+* \<use> - 控制在领地中使用对物品的权限。 True =正常服务器规则，False =拒绝使用。包括门，箱子，炉子，分配器，杠杆等。如果为True，覆盖container标志。
 
-* \<vehicledestroy> - Allows or denys vehicle destroy.
+* \<vehicledestroy> - 允许或禁止破坏载具。
 
-* \<waterflow> - allows or denys water flow, overrides flow.
+* \<waterflow> - 允许或禁止水流，覆盖flow标志。
 
-* \<command> - allows or denys command use in residence.
+* \<command> - 允许或禁止在领地中使用指令。
 
-* \<nomobs> - prevents monsters from entering residence.
+* \<nomobs> - 禁止怪物进入领地。
