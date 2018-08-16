@@ -4,6 +4,14 @@
 未经允许禁止转载。<br/>
 原Wiki:https://github.com/Zrips/Residence/wiki <br/>
 前往主页:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页
+
+## Copyright Notice
+Welcome to Residence Wiki in Chinese simplified！<br/>
+The Wiki was translated by Japerz and bluesadi.<br/>
+Do not redistribute without permission!<br/>
+Original Wiki Page:https://github.com/Zrips/Residence/wiki<br/>
+Go Homepage:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页<br/>
+
 ## 翻译工作参与者
 bluesadi翻译了以下篇目:
 * API 开发者帮助
@@ -16,10 +24,3 @@ Japerz翻译了以下篇目:
 * Commands 指令
 * Flag Default Settings and Behavior 标志的默认设置和行为
 * Residence Usage 使用说明
-
-## Copyright Notice
-Welcome to Residence Wiki in Chinese simplified！<br/>
-The Wiki was translated by Japerz and bluesadi.<br/>
-Do not redistribute without permission!<br/>
-Original Wiki Page:https://github.com/Zrips/Residence/wiki<br/>
-Go Homepage:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页<br/>
