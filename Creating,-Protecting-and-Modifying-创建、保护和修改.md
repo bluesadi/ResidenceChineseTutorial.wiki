@@ -107,3 +107,27 @@
 * \<command> - 允许或禁止在领地中使用指令。
 
 * \<nomobs> - 禁止怪物进入领地。
+### 为你的领地设置标志(flags):
+* 你可以为你创建的领地添加若干个标志来保护它。
+### 领地标志
+使用以下指令为你的领地设置标志:<br/>
+**/res set <residence> <flag> <true/false>** <br/>
+**例子:** <br/>
+**/res set area1 build false** - 这将会禁止除拥有者以外的其他玩家在领地 'area1'上建筑。 <br/>
+**/res set area1 move false** - 这将会禁止除拥有者以外的其他玩家在领地 'area1'上移动。 <br/>
+### 权限组标志
+如果你想为一个权限组添加标志,使用以下指令: <br/>
+**/res gset <residence> <group> <flag> <true/false>** <br/>
+**例子:** <br/> 
+/res gset area1 ops move true - 这将会允许所有OP在领地 'area1'上移动, 也包括领地的拥有者。
+### 玩家标志
+
+一些标志同样适用于玩家。 你可以使用pset指令为玩家设置标志权限. <br/>
+
+/res pset <residence> <player name> <flag> <true/false> <br/>
+
+**例子:** <br/>
+
+**/res pset area1 danjames build true** 这个指令意味着即使领地的权限设置BUILD标志为FALSE，玩家danjames也能够在领地上建筑。当玩家试图在领地内做某事时，他们的玩家标志会首先被检查，如果没有找到，则检查权限组标志，最后检查最终标志。
+
+如果你拥有residence.admin权限节点，你将可以绕过任何标志。
