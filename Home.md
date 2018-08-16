@@ -10,6 +10,7 @@ bluesadi翻译了以下篇目:
 * Creating, Protecting and Modifying 创建、保护和修改
 * Flags and Commands 标志和指令
 * Permissions 权限
+
 Japerz翻译了以下篇目:
 * Home 主页
 * Commands 指令
