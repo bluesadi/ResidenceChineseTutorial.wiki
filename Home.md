@@ -6,7 +6,7 @@
 前往主页:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/主页
 ## 翻译工作参与者
 bluesadi翻译了以下篇目:
-* API
+* API 开发者帮助
 * Creating, Protecting and Modifying 创建、保护和修改
 * Flags and Commands 标志和指令
 * Permissions 权限
