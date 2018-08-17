@@ -13,19 +13,19 @@
 /res reset [ResidenceName] - 初始化某个领地的所有标志。当试图初始化一个领地的时候该指令十分有用。<br/>
 /res set [ResidenceName] [FlagName] [true/false/remove] - 设置某领地的标志。当指令的发送者正站在一个领地内时，可以省略该指令的[ResidenceName]参数。当config.yml中的GUI选项开启时,直接使用/res set指令打开一个展示了该领地所有标志GUI的GUI界面,可以通过点击特点图标设置标志的值。<br/>
 ### Flag Names——标志名称
-设置标志的值为 **true**, 允许该标志对应的动作。
-设置标志的值为 **false**, 禁止该标志对应的动作。
-设置标志的值为 **enable**, 启用该标志。
-设置标志的值为 **disable**, 禁用该标志。
-设置标志的值为 **remove**, 从一个领地中移除某标志。
+设置标志的值为 **true**, 允许该标志对应的动作。<br/>
+设置标志的值为 **false**, 禁止该标志对应的动作。<br/>
+设置标志的值为 **enable**, 启用该标志。<br/>
+设置标志的值为 **disable**, 禁用该标志。<br/>
+设置标志的值为 **remove**, 从一个领地中移除某标志。<br/>
 
 **例子:** <br/>
-允许所有玩家在一个领地内使用"build"标志,添加build标志。
-**/res set** Z-Castle build true
-允许特定玩家在一个领地内使用"build"标志,添加build标志。
-**/res pset** Z-Castle johndoe build true
-移除特定玩家在一个领地内的所有标志。
-**/res pset** Z-Castle johndoe removeall
+允许所有玩家在一个领地内使用"build"标志,添加build标志。<br/>
+**/res set** Z-Castle build true<br/>
+允许特定玩家在一个领地内使用"build"标志,添加build标志。<br/>
+**/res pset** Z-Castle johndoe build true<br/>
+移除特定玩家在一个领地内的所有标志。<br/>
+**/res pset** Z-Castle johndoe removeall<br/>
 ### 标志名称 - 介绍
 **admin** - gives a player permission to change flags on a residence.<br/>
 **animalkilling** - allow or deny animal killing.<br/>
