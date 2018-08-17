@@ -92,14 +92,14 @@
 **lever** - allow or deny players use of levers.<br/>
 **mobexpdrop** - allow or deny mob dropping experience on death.<br/>
 **mobitemdrop** - allow or deny mob dropping items on death.<br/>
-**mobkilling - allow or deny mob killing.<br/>
+**mobkilling** - allow or deny mob killing.<br/>
 **monsters** - allow or deny monster spawns.<br/>
 **move** - allow or deny movement in the residence.<br/>
 **nanimals** - allow or deny natural animal spawns.<br/>
 **night** - sets night time in residence.<br/>
 **nmonsters** - allow or deny natural monster spawns.<br/>
 **nodurability** - allow or deny item durability loss.<br/>
-**nofly** - allow or deny fly in residence.<br/> Fly permission must be enabled on server for this to take effect.<br/>
+**nofly** - allow or deny fly in residence.Fly permission must be enabled on server for this to take effect.<br/>
 **nomobs** - allow or deny monsters from entering a residence.<br/>
 **note** - allow or deny players use of note blocks.<br/>
 **overridepvp** - allow or deny override any plugin with pvp protection.<br/>
