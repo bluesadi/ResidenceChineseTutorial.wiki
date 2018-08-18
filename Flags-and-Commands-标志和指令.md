@@ -5,7 +5,7 @@
 / res check [ResidenceName] [FlagName] [PlayerName] - 检查住所在住所的标志或住宅的玩家旗帜。 如果你想知道是否允许“tp”，你可以使用/res check MyResidence tp，如果MyResidence领地已经设置了该标志，你会收到一个确认，例如“标志tp已被应用于领地MyResidence，Value= True <br/>
 **/res clearflags [ResidenceName]** - 清除领地当前设置的所有标志。 <br/>
 **/res flags** - 列出玩家或领地设置的所有标志。<br/>
-**/res gset [GroupName] [FlagName] [true/false/remove] **- 为某权限组设置标志的值<br/>
+**/res gset [GroupName] [FlagName] [true/false/remove]** - 为某权限组设置标志的值<br/>
 /res lset [blacklist/ignorelist] [Material] - 从领地的blacklist或ignorelist中添加或删除一个方块。<br/>
 /res lset info - 展示领地的blacklist或ignorelist设置。<br/>
 /res pdel [ResidenceName] [PlayerName] - 删除一个玩家在某领地上的所有标志。如果当指令使用时该玩家正在领地中,则不会立即对玩家造成影响。<br/>
