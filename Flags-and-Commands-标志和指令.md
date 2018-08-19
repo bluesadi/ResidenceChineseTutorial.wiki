@@ -53,10 +53,10 @@
 **coords** - 隐藏领地坐标。<br/>
 **craft** - 允许使用 table, enchant and brew 标志。<br/>
 **creeper** - 允许或禁止苦力怕爆炸。<br/>
-**damage** - allow or deny all entity damage in a residence.<br/>
-**day** - sets day time in residence.<br/>
-**decay** - allow or deny decaying in a residence.<br/>
-**destroy** - allow or deny destruction of blocks, overrides the build flag.<br/>
+**damage** - 允许或禁止领地内的实体造成伤害。<br/>
+**day** - 设置领地内的时间。<br/>
+**decay** - 允许或禁止领地内的树叶凋落。<br/>
+**destroy** - 允许或禁止方块毁坏, overrides the build flag.<br/>
 **diode** - allow or deny players use of redstone repeaters.<br/>
 **door** - allow or deny players opening/closing of doors and trap doors.<br/>
 **dragongrief** - allow or deny ender dragon block griefing.<br/>
