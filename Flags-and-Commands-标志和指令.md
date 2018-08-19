@@ -27,31 +27,31 @@
 移除特定玩家在一个领地内的所有标志。<br/>
 **/res pset** Z-Castle johndoe removeall<br/>
 ### 标志名称 - 介绍
-**admin** - gives a player permission to change flags on a residence.<br/>
-**animalkilling** - allow or deny animal killing.<br/>
-**animals** - allow or deny animal spawns.<br/>
-**anvil** - allow or deny use of an anvil.<br/>
-**backup** - allow or deny riding a horse in a residence.<br/>
-**bank** - allow or deny deposit/withdraw money from a residence bank.<br/>
-**beacon** - allow or deny interaction with beacon.<br/>
-**bed** - allow or deny players use of a bed (sleep).
-**brew** - allow or deny players using a brewing stand.<br/>
-**bucket** - allow or deny bucket filling or emptying.<br/> REMOVED - DEPRECATED
-**bucketempty** - allow or deny empty buckets.<br/> REMOVED - DEPRECATED
-**bucketfill** - allow or deny filling a bucket with any liquid.<br/> REMOVED - DEPRECATED
-**build** - allow or deny building anything in a residence.<br/>
-**burn** - allow or deny Mob combustion in a residence.<br/>
-**button** - allow or deny players using a button.<br/>
-**cake** - allow or deny players eating cake.<br/>
-**canimals** - allow or deny custom animal spawns.<br/>
-**chat** - allow or deny joining chat room in a residence.<br/>
+**admin** - 给予玩家设置领地的标志的权限。<br/>
+**animalkilling** - 允许或禁止玩家杀死动物。<br/>
+**animals** - 允许或禁止动物生成。<br/>
+**anvil** - 允许或禁止使用铁砧。<br/>
+**backup** - 允许或禁止玩家在领地内骑马。<br/>
+**bank** - 允许或禁止玩家从领地银行存/取钱。<br/>
+**beacon** - 允许或禁止玩家与信标交互。<br/>
+**bed** - 允许或禁止玩家使用床(睡觉)。<br/>
+**brew** - 允许或禁止玩家使用酿造台。<br/>
+**bucket** - 允许或禁止玩家使用填满或空的桶。 已移除 - 已过期 <br/>
+**bucketempty** - 允许或禁止玩家使用空的桶。 已移除 - 已过期 <br/>
+**bucketfill** - 允许或禁止玩家使用填满的桶。 已移除 - 已过期 <br/>
+**build** - 允许或禁止玩家在领地内建筑。<br/>
+**burn** - 允许或禁止领地内的怪物燃烧。<br/>
+**button** - 允许或禁止玩家使用按钮。<br/>
+**cake** - 允许或禁止玩家食用蛋糕。<br/>
+**canimals** - 允许或禁止自定义的动物生成。<br/>
+**chat** - 允许或禁止玩家加入领地聊天房间。<br/>
 **chorustp** - allow or deny teleporting to a residence with chorus fruit.<br/>
-**cmonsters** - allow or deny custom monster spawns.<br/>
-**command** - ENABLE or DISABLE comamnd block use in residences.<br/> Use with commandblock flag.<br/>
-**commandblock** - allow or deny command block interaction.<br/>
-**container** - allow or deny use of furnaces, chests, dispensers, etc...
-**coords** - hides residence coordinates.<br/>
-**craft** - grants table, enchant and brew flags.<br/>
+**cmonsters** - 允许或禁止自定义怪物生成。<br/>
+**command** - 启用或禁止在领地内的命令方块。与commandblock标志一起使用。<br/>
+**commandblock** - 允许或禁止与命令方块交互。<br/>
+**container** - 允许或禁止箱子，发射器，熔炉等容器。<br/>
+**coords** - 隐藏领地坐标。<br/>
+**craft** - 允许使用 table, enchant and brew 标志。<br/>
 **creeper** - allow or deny creeper explosions.<br/>
 **damage** - allow or deny all entity damage in a residence.<br/>
 **day** - sets day time in residence.<br/>
