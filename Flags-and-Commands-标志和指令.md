@@ -56,40 +56,40 @@
 **damage** - 允许或禁止领地内的实体造成伤害。<br/>
 **day** - 设置领地内的时间。<br/>
 **decay** - 允许或禁止领地内的树叶凋落。<br/>
-**destroy** - 允许或禁止方块毁坏, overrides the build flag.<br/>
-**diode** - allow or deny players use of redstone repeaters.<br/>
-**door** - allow or deny players opening/closing of doors and trap doors.<br/>
-**dragongrief** - allow or deny ender dragon block griefing.<br/>
-**dryup** - allow or deny land from drying up.<br/>
-**dye** - allow or deny sheep dyeing.<br/>
-**egg** - allow or deny interaction with dragon egg.<br/>
-**enchant** - allow or deny players using enchantment tables.<br/>
-**enderpearl** - allow or deny teleporting to a residence with enderpearl in hand.<br/>
-**explode** - allow or deny explosions in a residence.<br/>
-**falldamage** - allow or deny fall damage in a residence.<br/> When negated/denied, player will not suffer fall damage.<br/>
-**fallinprotection** - allow or deny falling blocks into a residence from above it.<br/> (e.<br/>g.<br/> sand, gravel & from sand cannons). Default is allow when set to true or removed.<br/>
-**feed** - allow or deny feeding occupants.<br/>
-**fireball** - Allow or deny fire balls. Default is allow when set to true or removed.<br/>
-**firespread** - allow or deny fire spread. Default is allow when set to true or removed.<br/>
-**flow** - allow or deny liquid flow.<br/> Default is allow when set to true or removed.<br/>
-**flowinprotection** - allow or deny water flow into residence from outside.<br/> Default is allow when set to true or removed.<br/>
-**flowerpot** - Allow or deny interaction with flower pot.<br/>
-**glow** - allow or deny players glowing when entering a residence.<br/>
-**grow** - allow or deny plant growing.<br/>
-**healing** - allow or deny healing its occupants.<br/>
-**hidden** - allow or deny residence from list or listall commands.<br/>
-**hook** - allow or deny fishing rod hooking of entities.<br/> Default is allow when set to true or removed.<br/>
-**hotfloor** - allow or deny damage from walking on magma blocks.<br/>
-**iceform** - allow or deny ice forming.<br/>
-**icemelt** - allow or deny ice melting.<br/>
-**ignite** - allow or deny fire ignition.<br/>
-**jump2** - allow or deny player jumping up 2 blocks.<br/>
-**jump3** - allow or deny player jumping up 3 blocks.<br/>
-**keepexp** - allow or deny players keeping experience after death.<br/>
-**keepinv** - allow or deny players keeping inventory after death.<br/>
-**lavaflow** - allow or deny lava flow, overrides flow.<br/>
-**leash** - allow or deny animal leashing.<br/>
-**lever** - allow or deny players use of levers.<br/>
+**destroy** - 允许或禁止破坏方块，会覆盖build标志。<br/>
+**diode** - 允许或禁止玩家使用红石中继器。<br/>
+**door** - 允许或禁止玩家使用门和活板门。<br/>
+**dragongrief** - 允许或禁止末影龙破坏方块。<br/>
+**dryup** - 允许或禁止耕地干枯。<br/>
+**dye** - 允许或禁止给绵羊染色。<br/>
+**egg** - 允许或禁止与龙蛋交互。<br/>
+**enchant** - 允许或禁止玩家使用附魔台。<br/>
+**enderpearl** - 允许或禁止通过末影珍珠传送到领地。<br/>
+**explode** - 允许或禁止领地内的爆炸。<br/>
+**falldamage** - 允许或禁止领地内的掉落伤害。当关闭或禁止该选项时，玩家不会受到掉落伤害。<br/>
+**fallinprotection** - 允许或禁止方块从领地上方掉落到领地内。(例如沙子和沙砾)。当设置为True或Removed的时候为允许。<br/>
+**feed** - 允许或禁止喂食。<br/>
+**fireball** - 允许或禁止火球。当设置为True或Removed的时候为允许。<br/>
+**firespread** - 允许或禁止火焰蔓延。 当设置为True或Removed的时候为允许。<br/>
+**flow** - 允许或禁止液体流动。当设置为True或Removed的时候为允许。<br/>
+**flowinprotection** - 允许或禁止液体从领地外流向领地内。当设置为True或Removed的时候为允许。<br/>
+**flowerpot** - 允许或禁止与花盆交互。<br/>
+**glow** - 允许或禁止玩家进入领地时发光。<br/>
+**grow** - 允许或禁止植物生长。<br/>
+**healing** - 允许或禁止领地治疗领地居住者。<br/>
+**hidden** - 从 /list 或 /listall 指令中隐藏该领地。<br/>
+**hook** - 允许或禁止鱼竿钓到某实体。当设置为True或Removed的时候为允许。<br/>
+**hotfloor** - 允许或禁止在岩浆方块上行走造成的伤害。<br/>
+**iceform** - 允许或禁止结冰。<br/>
+**icemelt** - 允许或禁止冰融化。<br/>
+**ignite** - 允许或禁止点火。<br/>
+**jump2** - 允许或禁止玩家跳上两个方块。<br/>
+**jump3** - 允许或禁止玩家跳上三个方块。<br/>
+**keepexp** - 允许或禁止玩家在死后保留等级。<br/>
+**keepinv** - 允许或禁止玩家在死后保留背包。<br/>
+**lavaflow** - 允许或禁止熔浆流动，覆盖flow标志。<br/>
+**leash** - 允许或禁止拴绳。<br/>
+**lever** - 允许或禁止玩家使用拉杆。<br/>
 **mobexpdrop** - allow or deny mob dropping experience on death.<br/>
 **mobitemdrop** - allow or deny mob dropping items on death.<br/>
 **mobkilling** - allow or deny mob killing.<br/>
