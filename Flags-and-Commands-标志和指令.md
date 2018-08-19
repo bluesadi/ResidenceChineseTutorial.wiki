@@ -6,12 +6,12 @@
 **/res clearflags [ResidenceName]** - 清除领地当前设置的所有标志。 <br/>
 **/res flags** - 列出玩家或领地设置的所有标志。<br/>
 **/res gset [GroupName] [FlagName] [true/false/remove]** - 为某权限组设置标志的值<br/>
-/res lset [blacklist/ignorelist] [Material] - 从领地的blacklist或ignorelist中添加或删除一个方块。<br/>
-/res lset info - 展示领地的blacklist或ignorelist设置。<br/>
-/res pdel [ResidenceName] [PlayerName] - 删除一个玩家在某领地上的所有标志。如果当指令使用时该玩家正在领地中,则不会立即对玩家造成影响。<br/>
-/res pset [PlayerName] [FlagName] [true/false/remove] - 设置某玩家的标志。<br/>
-/res reset [ResidenceName] - 初始化某个领地的所有标志。当试图初始化一个领地的时候该指令十分有用。<br/>
-/res set [ResidenceName] [FlagName] [true/false/remove] - 设置某领地的标志。当指令的发送者正站在一个领地内时，可以省略该指令的[ResidenceName]参数。当config.yml中的GUI选项开启时,直接使用/res set指令打开一个展示了该领地所有标志GUI的GUI界面,可以通过点击特点图标设置标志的值。<br/>
+**/res lset [blacklist/ignorelist] [Material]** - 从领地的blacklist或ignorelist中添加或删除一个方块。<br/>
+**/res lset info** - 展示领地的blacklist或ignorelist设置。<br/>
+**/res pdel [ResidenceName] [PlayerName]** - 删除一个玩家在某领地上的所有标志。如果当指令使用时该玩家正在领地中,则不会立即对玩家造成影响。<br/>
+**/res pset [PlayerName] [FlagName] [true/false/remove]** - 设置某玩家的标志。<br/>
+**/res reset [ResidenceName]** - 初始化某个领地的所有标志。当试图初始化一个领地的时候该指令十分有用。<br/>
+**/res set [ResidenceName] [FlagName] [true/false/remove]** - 设置某领地的标志。当指令的发送者正站在一个领地内时，可以省略该指令的[ResidenceName]参数。当config.yml中的GUI选项开启时,直接使用/res set指令打开一个展示了该领地所有标志GUI的GUI界面,可以通过点击特点图标设置标志的值。<br/>
 ### Flag Names——标志名称
 设置标志的值为 **true**, 允许该标志对应的动作。<br/>
 设置标志的值为 **false**, 禁止该标志对应的动作。<br/>
@@ -52,7 +52,7 @@
 **container** - 允许或禁止箱子，发射器，熔炉等容器。<br/>
 **coords** - 隐藏领地坐标。<br/>
 **craft** - 允许使用 table, enchant and brew 标志。<br/>
-**creeper** - allow or deny creeper explosions.<br/>
+**creeper** - 允许或禁止苦力怕爆炸。<br/>
 **damage** - allow or deny all entity damage in a residence.<br/>
 **day** - sets day time in residence.<br/>
 **decay** - allow or deny decaying in a residence.<br/>
