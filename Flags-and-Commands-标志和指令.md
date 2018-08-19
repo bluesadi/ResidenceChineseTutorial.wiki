@@ -45,7 +45,7 @@
 **cake** - 允许或禁止玩家食用蛋糕。<br/>
 **canimals** - 允许或禁止自定义的动物生成。<br/>
 **chat** - 允许或禁止玩家加入领地聊天房间。<br/>
-**chorustp** - allow or deny teleporting to a residence with chorus fruit.<br/>
+**chorustp** - 允许或禁止玩家通过紫颂果传送到领地。<br/>
 **cmonsters** - 允许或禁止自定义怪物生成。<br/>
 **command** - 启用或禁止在领地内的命令方块。与commandblock标志一起使用。<br/>
 **commandblock** - 允许或禁止与命令方块交互。<br/>
@@ -90,47 +90,47 @@
 **lavaflow** - 允许或禁止熔浆流动，覆盖flow标志。<br/>
 **leash** - 允许或禁止拴绳。<br/>
 **lever** - 允许或禁止玩家使用拉杆。<br/>
-**mobexpdrop** - allow or deny mob dropping experience on death.<br/>
-**mobitemdrop** - allow or deny mob dropping items on death.<br/>
-**mobkilling** - allow or deny mob killing.<br/>
-**monsters** - allow or deny monster spawns.<br/>
-**move** - allow or deny movement in the residence.<br/>
-**nanimals** - allow or deny natural animal spawns.<br/>
-**night** - sets night time in residence.<br/>
-**nmonsters** - allow or deny natural monster spawns.<br/>
-**nodurability** - allow or deny item durability loss.<br/>
-**nofly** - allow or deny fly in residence.Fly permission must be enabled on server for this to take effect.<br/>
-**nomobs** - allow or deny monsters from entering a residence.<br/>
-**note** - allow or deny players use of note blocks.<br/>
-**overridepvp** - allow or deny override any plugin with pvp protection.<br/>
-**piston** - allow or deny pistons from pushing or pulling blocks in the residence.<br/>
-**pistonprotection** - ENABLE or DISABLE piston block move in or out of residence - also requires piston flag.<br/> Default is set to disabled when set to false or removed.<br/>
-**place** - allow or deny placement of blocks, overrides the build flag.<br/>
-**pressure** - allow or deny players use of pressure plates.<br/>
-**pvp** - allow or deny pvp in the residence.<br/> Default is allow when set to true or removed.<br/>
-**rain** - Sets weather to rainy in residence.<br/>
-**redstone** - Gives lever, diode, button, pressure, note flags.<br/>
-**respawn** - allow or deny automatically respawning a player.<br/>
-**riding** - allow or deny riding a horse.<br/> Default is allow when set to true or removed.<br/>
-**sanimals** - allow or deny spawner or spawn egg animal spawns.<br/>
-**shear** - allow or deny sheep shearing.<br/>
-**shop** - adds residence to special residence shop list.<br/>
-**smonsters** - allow or deny spawner or spawn egg monster spawns.<br/>
-**snowball** - allow or deny snowball knockback.<br/>
-**snowtrail** - allow or deny snowman snow trails.<br/>
-**spread** - allow or deny block spreading.<br/>
-**subzone** - allow or deny a player to make subzones in the residence.<br/>
-**sun** - Sets weather to sunny in residence.<br/>
-**table** - allow or deny players to use workbenches.<br/>
-**tnt** - allow or deny tnt explosions.<br/>
-**tp** - allow or deny teleporting to the residence.<br/>
-**trade** - Allow or deny villager trading in residence.<br/>
-**trample** - Allow or deny crop trampling in residence.<br/>
-**trusted** - gives build, use, move, container and tp flags.<br/>
-**use** - allow or deny use of doors, lever, buttons, etc...
-**vehicledestroy** - allow or deny vehicle destroy.<br/>
-**waterflow** - allow or deny water flow, overrides flow.<br/>
-**witherdamage** - allow damage from a wither inside a residence. Default is deny when set to false or removed.<br/>
-**witherdestruction** - allow damage to blocks from a wither inside a residence. Default is deny when set to false or removed.<br/> **Requires explode flag set to true when withdestruction is set to true.<br/>
-**wspeed1** - Change players walk speed in residence to 0.25.<br/>
-**wspeed2** - Change players walk speed in residence to 1.0.
+**mobexpdrop** - 允许或禁止怪物经验掉落。<br/>
+**mobitemdrop** - 允许或禁止怪物物品掉落。<br/>
+**mobkilling** - 允许或禁止杀死怪物。<br/>
+**monsters** - 允许或禁止怪物生成。<br/>
+**move** - 允许或禁止在领地内移动。<br/>
+**nanimals** - 允许或禁止自然的动物生成。<br/>
+**night** - 设置领地的时间为晚上。<br/>
+**nmonsters** - 允许或禁止怪物生成。<br/>
+**nodurability** - 允许或禁止物品耐久度损耗。<br/>
+**nofly** - 允许或禁止在领地内飞行。覆盖residence.fly.override权限节点。<br/>
+**nomobs** - 允许或禁止怪物进入领地。<br/>
+**note** - 允许或禁止玩家使用音符盒。<br/>
+**overridepvp** - 允许或禁止其他插件的PVP保护。<br/>
+**piston** - 允许或禁止使用活塞。 True =允许活塞移动，false =禁止活塞移动。不控制放置或破坏活塞。<br/>
+**pistonprotection** - 允许或禁止领地外的活塞移动至领地内 - 需要piston标志。当设置为False或Removed的时候为禁止。br/>
+**place** - 允许或禁止方块的放置，覆盖build标志。<br/>
+**pressure** - 允许或禁止玩家使用压力板。<br/>
+**pvp** - 控制PVP。 True =允许PVP，false =玩家不能攻击其他玩家或驯服的狼。当设置为True或Removed的时候为允许。<br/>
+**rain** - 设置领地内是否会下雨。<br/>
+**redstone** - 提供lever, diode, button, pressure, note权限。<br/>
+**respawn** - 允许或禁止自动复活一个玩家。<br/>
+**riding** - 允许或禁止骑马。当设置为True或Removed的时候为允许。<br/>
+**sanimals** - 允许或禁止动物的蛋生成动物。<br/>
+**shear** - 允许或禁止剪羊毛。<br/>
+**shop** - 将领地添加到特殊领地商店列表中。<br/>
+**smonsters** - 允许或禁止怪物的蛋生成怪物。<br/>
+**snowball** - 允许或禁止雪球攻击。<br/>
+**snowtrail** - 允许或禁止雪傀儡移动造成的雪迹。<br/>
+**spread** - 允许或禁止方块蔓延。<br/>
+**subzone** - 允许或禁止创建子领地。<br/>
+**sun** - 设置领地内的天气为天晴。<br/>
+**table** - 允许或禁止玩家使用工作台。<br/>
+**tnt** - 允许或禁止TNT爆炸。<br/>
+**tp** - 允许或禁止传送到这个领地。<br/>
+**trade** - 允许或禁止在领地内与村民进行交易。<br/>
+**trample** - 允许或禁止在领地内践踏作物。<br/>
+**trusted** - 将玩家添加至领地的信任列表并提供以下权限：use，tp，build，container，bucket，move，leash，animalkilling，mobkilling，shear。<br/>
+**use** - 控制在领地中使用对物品的权限。 True =正常服务器规则，False =拒绝使用。包括门，箱子，熔炉，发射器，拉杆等。如果为True，覆盖container标志。
+**vehicledestroy** - 允许或禁止载具毁坏。<br/>
+**waterflow** - 允许或禁止水流，覆盖flow标志。<br/>
+**witherdamage** - 允许或禁止领地内的凋零造成伤害。当设置为False或Removed的时候为禁止。<br/>
+**witherdestruction** - 允许或禁止领地内凋零破坏方块。当设置为False或Removed的时候为禁止。当该标志设置为True时也需要explode设置为True<br/>
+**wspeed1** - 设置领地内的移动速度为0.25.<br/>
+**wspeed2** - 设置领地内的移动速度为1.0.
