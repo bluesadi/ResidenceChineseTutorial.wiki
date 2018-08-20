@@ -68,27 +68,27 @@
 </tr>
 <tr>
 <td align="left"><b>bucket</b></td>
-<td align="center">N/A</td>
-<td align="center">N/A</td>
-<td align="left">REMOVED - DEPRECATED</td>
+<td align="center">无</td>
+<td align="center">无</td>
+<td align="left">已移除 - 弃用</td>
 </tr>
 <tr>
 <td align="left"><b>bucketempty</b></td>
-<td align="center">N/A</td>
-<td align="center">N/A</td>
-<td align="left">REMOVED - DEPRECATED</td>
+<td align="center">无</td>
+<td align="center">无</td>
+<td align="left">已移除 - 弃用</td>
 </tr>
 <tr>
 <td align="left"><b>bucketfill</b></td>
-<td align="center">N/A</td>
-<td align="center">N/A</td>
-<td align="left">REMOVED - DEPRECATED</td>
+<td align="center">无</td>
+<td align="center">无</td>
+<td align="left">已移除 - 弃用</td>
 </tr>
 <tr>
 <td align="left"><b>build</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows building anything in a residence</td>
+<td align="left">允许玩家在领地内建筑</td>
 </tr>
 <tr>
 <td align="left"><b>burn</b></td>
@@ -100,187 +100,187 @@
 <td align="left"><b>button</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of a button</td>
+<td align="left">允许玩家在领地内使用按钮</td>
 </tr>
 <tr>
 <td align="left"><b>cake</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows eating cake in a residence</td>
+<td align="left">允许玩家在领地内啃蛋糕</td>
 </tr>
 <tr>
 <td align="left"><b>canimals</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows custom animal spawning</td>
+<td align="left">允许自定义怪物生成</td>
 </tr>
 <tr>
 <td align="left"><b>chat</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows joining a residence chat room</td>
+<td align="left">允许加入领地内的聊天室</td>
 </tr>
 <tr>
 <td align="left"><b>chorustp</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows teleporting to a residence with chorus fruit in hand</td>
+<td align="left">允许在手中拿着chorus fruit来传送（具体作用未知）</td>
 </tr>
 <tr>
 <td align="left"><b>cmonsters</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows custom monster spawning</td>
+<td align="left">允许自定义怪物生成</td>
 </tr>
 <tr>
 <td align="left"><b>command</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows command block use in residences - requires commandblock flag also being set to true</td>
+<td align="left">允许玩家在领地内使用指令 - 需要 commandblock （命令方块）标志 也设置为“开启”</td>
 </tr>
 <tr>
 <td align="left"><b>commandblock</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows command block interaction - when command is set to false, players cannot place a command block</td>
+<td align="left">允许在领地内使用命令方块 - 当 command 标志 设置为“False"的时候，玩家不能放置命令方块</td>
 </tr>
 <tr>
 <td align="left"><b>container</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows use of furnaces, chests, dispensers, hoppers and ItemFrame fill/empty actions</td>
+<td align="left">允许在领地内使用漏斗, 箱子以及其他的容器</td>
 </tr>
 <tr>
 <td align="left"><b>coords</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">hides residence coordinates</td>
+<td align="left">隐藏领地坐标</td>
 </tr>
 <tr>
 <td align="left"><b>craft</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">enables table, enchant and brew flags being set to true</td>
+<td align="left">允许在领地内使用工作台, enchant 以及 brew 标志需要设置为”开启“</td>
 </tr>
 <tr>
 <td align="left"><b>creeper</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows creeper explosions in a residence</td>
+<td align="left">允许苦力怕在你领地里爆炸</td>
 </tr>
 <tr>
 <td align="left"><b>damage</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows all entity damage in a residence</td>
+<td align="left">允许领地中的所以实体破坏</td>
 </tr>
 <tr>
 <td align="left"><b>day</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">sets day time in residence and not changing the entire world time setting</td>
+<td align="left">将领地内固定为白天（不会改变整个世界的时间）</td>
 </tr>
 <tr>
 <td align="left"><b>decay</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows decaying of trees, leaves, gardens, grass, etc in a residence</td>
+<td align="left">允许在领地中树叶以及草会腐烂（就是消失）</td>
 </tr>
 <tr>
 <td align="left"><b>destroy</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows destruction/breaking of blocks and ItemFrames, overrides the build flag setting and when set to false, Withers will not destroy blocks.</td>
+<td align="left">允许玩家在领地内破坏或者采集, 当 build (建筑）标志设置为”False"的时候，玩家将不能破坏</td>
 </tr>
 <tr>
 <td align="left"><b>diode</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of redstone repeaters in a residence</td>
+<td align="left">允许在领地内使用红石电路</td>
 </tr>
 <tr>
 <td align="left"><b>door</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows opening/closing of doors and trap doors in a residence</td>
+<td align="left">允许在领地内打开或关闭门</td>
 </tr>
 <tr>
 <td align="left"><b>dragongrief</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows ender dragon block griefing</td>
+<td align="left">禁止末影龙破坏领地内的方块</td>
 </tr>
 <tr>
 <td align="left"><b>dryup</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows land to dry and evaporate water</td>
+<td align="left">允许领地内蒸发水（禁止水的生成）</td>
 </tr>
 <tr>
 <td align="left"><b>dye</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows sheep dyeing of any color</td>
+<td align="left">允许给羊染色</td>
 </tr>
 <tr>
 <td align="left"><b>egg</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows interaction with dragon eggs</td>
+<td align="left">允许与龙蛋交互</td>
 </tr>
 <tr>
 <td align="left"><b>enchant</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows using enchantment tables <B>???does this need craft flag set to true???</B></font></td>
+<td align="left">允许使用附魔台 <B>???这玩意儿需要设置 craft 标志为"启用“吗???在论坛告诉我！</B></font></td>
 </tr>
 <tr>
 <td align="left"><b>enderpearl</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows teleporting to a residence with enderpearl in hand</td>
+<td align="left">允许使用末影珍珠传送到领地内</td>
 </tr>
 <tr>
 <td align="left"><b>explode</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows explosions in a residence (TNT, Ender Crystals and Fire Balls)</td>
+<td align="left">允许领地内爆炸 (TNT,  末影水晶 和 火球)</td>
 </tr>
 <tr>
 <td align="left"><b>falldamage</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows fall damage in a residence - when set to false, player will not suffer fall damage</td>
+<td align="left">启用领地内的掉落伤害 - 当设置为"开启"的时候，玩家将不会受到掉落伤害</td>
 </tr>
 <tr>
 <td align="left"><b>feed</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows feeding occupants in a residence</td>
+<td align="left">允许在领地内喂食</td>
 </tr>
 <tr>
 <td align="left"><b>fireball</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows fire balls in a residence - set explode flag to false when no damage is preferred</td>
+<td align="left">允许在领地内使用火球 - 设置 explode （爆炸）标志为"false"的时候，火球将不会有爆炸伤害</td>
 </tr>
 <tr>
 <td align="left"><b>firespread</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows fire spreading in a residence</td>
+<td align="left">允许火焰在领地内蔓延</td>
 </tr>
 <tr>
 <td align="left"><b>flow</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows liquid to flow in a residence - used for water and lava</td>
+<td align="left">允许流体在领地内流动 - 水以及岩浆会在领地内流动</td>
 </tr>
 <tr>
 <td align="left"><b>flowerpot</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows interaction with flower pot - adding or removing a flower/plant</td>
+<td align="left">允许与花盆交互 - 往花盆内种植 花/植物</td>
 </tr>
 <tr>
 <td align="left"><b>glow</b></td>
