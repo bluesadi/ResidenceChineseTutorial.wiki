@@ -286,121 +286,121 @@
 <td align="left"><b>glow</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows all players to glow when inside a residence</td>
+<td align="left">允许领地内的光源</td>
 </tr>
 <tr>
 <td align="left"><b>grow</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows plants to grow in a residence</td>
+<td align="left">允许领地内的植物生长</td>
 </tr>
 <tr>
 <td align="left"><b>healing</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows healing occupants in a residence when they have sustained damage</td>
+<td align="left">允许玩家在领地的时候快速治疗</td>
 </tr>
 <tr>
 <td align="left"><b>hidden</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows residences to be hidden when players use the <b>/res list</b> or <b>/res listall</b> commands</td>
+<td align="left">允许领地在其他玩家使用指令 <b>/res list</b> 或 <b>/res listall</b> 的时候隐藏</td>
 </tr>
 <tr>
 <td align="left"><b>hook</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows fishing rod hooking of entities in a residence</td>
+<td align="left">允许在领地内使用钓鱼杆的钩子</td>
 </tr>
 <tr>
 <td align="left"><b>hotfloor</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows damage to players when walking on magma blocks if feet are unprotected</td>
+<td align="left">如果没有穿着防护鞋，玩家在岩浆块上行走时会受到伤害</td>
 </tr>
 <tr>
 <td align="left"><b>iceform</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows ice to form in a residence</td>
+<td align="left">允许冰在领地中生成</td>
 </tr>
 <tr>
 <td align="left"><b>icemelt</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows ice to melt in a residence</td>
+<td align="left">允许冰在领地内融化</td>
 </tr>
 <tr>
 <td align="left"><b>ignite</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows fire ignition in a residence - if firespread flag is set to false, fire can be lit, but not spread</td>
+<td align="left">在领地内允许点火 - 如果 firespread （火蔓延）标志设置为"false”, 火焰可以防止蔓延</td>
 </tr>
 <tr>
 <td align="left"><b>itemdrop</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">prevents item drop from inventory</td>
+<td align="left">防止物品在领地内掉落</td>
 </tr>
 <tr>
 <td align="left"><b>itempickup</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">prevents item pickup from ground</td>
+<td align="left">防止掉在地上的物品被捡起来</td>
 </tr>
 <tr>
 <td align="left"><b>jump2</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows a player jumping up 2 blocks at a time in a residence</td>
+<td align="left">允许玩家在领地内可以跳到两格高</td>
 </tr>
 <tr>
 <td align="left"><b>jump3</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows a player jumping up 3 blocks at a time in a residence</td>
+<td align="left">允许玩家在领地内可以跳到三格高</td>
 </tr>
 <tr>
 <td align="left"><b>keepexp</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to keep all their experience points after death</td>
+<td align="left">当玩家死亡后保留死亡玩家的经验值</td>
 </tr>
 <tr>
 <td align="left"><b>keepinv</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to keep their inventory after death</td>
+<td align="left">当玩家死亡后保留死亡玩家的物品</td>
 </tr>
 <tr>
 <td align="left"><b>lavaflow</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows lava flow, overrides the flow flag when flow is set to false</td>
+<td align="left">允许岩浆流动, 需要将 flow (液体流动)标志设置为"false"(能做到的事情是让水流动，只让岩浆不流动)</td>
 </tr>
 <tr>
 <td align="left"><b>leash</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of a lead/leash on an animal in a residence</td>
+<td align="left">允许在领地里给动物上项圈</td>
 </tr>
 <tr>
 <td align="left"><b>lever</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to use levers in a residence</td>
+<td align="left">允许玩家在领地内使用杠杆</td>
 </tr>
 <tr>
 <td align="left"><b>mobexpdrop</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows mobs to drop experience points on death</td>
+<td align="left">允许怪物在死亡时掉落经验</td>
 </tr>
 <tr>
 <td align="left"><b>mobitemdrop</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows mobs to drop items on death</td>
+<td align="left">允许怪物在死亡时掉落物品</td>
 </tr>
 <tr>
 <td align="left"><b>mobkilling</b></td>
@@ -412,31 +412,31 @@
 <td align="left"><b>monsters</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows monsters to spawn in a residence</td>
+<td align="left">允许玩家在领地内击杀怪物</td>
 </tr>
 <tr>
 <td align="left"><b>move</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to move inside a residence</td>
+<td align="left">允许玩家在领地内移动</td>
 </tr>
 <tr>
 <td align="left"><b>nanimals</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows natural animal spawning in a residence (cows, pigs, sheep, horses, chickens)</td>
+<td align="left">允许野生动物在领地内生成(牛, 猪, 羊, 马, 鸡等...)</td>
 </tr>
 <tr>
 <td align="left"><b>night</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">sets night time in residence and not changing the entire world time setting</td>
+<td align="left">设置领地内时间固定为夜晚</td>
 </tr>
 <tr>
 <td align="left"><b>nmonsters</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows natural monsters to spawn in a residence <b>???what are natural monsters???</b></td>
+<td align="left">允许野生怪物在领地内生成<b>???what are natural monsters???</b></td>
 </tr>
 <tr>
 <td align="left"><b>nodurability</b></td>
