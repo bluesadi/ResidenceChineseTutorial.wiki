@@ -406,7 +406,7 @@
 <td align="left"><b>mobkilling</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to kill mobs in a residence</td>
+<td align="left">允许玩家在领地内击杀怪物</td>
 </tr>
 <tr>
 <td align="left"><b>monsters</b></td>
