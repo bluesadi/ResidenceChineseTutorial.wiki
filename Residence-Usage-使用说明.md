@@ -1,54 +1,54 @@
-# **Command List**  
-Full Command List and explanation on command usage described below. [ ] brackets indicate an additional argument to provide. Do not include the brackets themselves.  To run a command as admin, use **/resadmin** instead of **/res**
+# **指令列表**  
+完整命令列表和有关命令用法的说明如下所述。 [ ] 括号表示要提供的附加参数. 不要包括括号本身（例如我想创建一个领地要输入/res create [领地名],我需要输入的是/res create 2333 而不是/res create [2333])  如果想要以管理身份使用指令, 输入 **/resadmin** 而不是 **/res**
 
-## **General Commands**  
-**/res ?** [_pagenumber_] - displays help. Typing a number at the end moves to a different page. Defaults to page 1.  
-**/resadmin** - use this instead of /res whenever you want to run something as admin.  
+## **基本指令**  
+**/res ?** [_页数_] - 显示帮助. 输入页数来换页. 默认从第一页开始.  
+**/resadmin** - 当你想用管理员权限来使用领地插件，你随时都可以使用这个指令来替换/res。
 
-## **Selection Commands**  
-**/res select** [_x y z_] - select a cuboid area to protect, using either the selection tool (wooden axe by default) or specifying X, Y, and Z as a distance on those axes from the center point where you are standing. Example: **/res select 10 5 10** would select an area of 21 wide x 11 high x 21 long which is double the selection size plus the one block you are standing on.  
-**/res select chunk** - Select a whole chunk for protection. 
-**/res select auto** - Starts automatic selection process.   
-**/res select expand** [_amount_] - Expand selection in direction your looking.  
-**/res select size** - show selected area size and cost.
-**/res select shift** [_amount_] - Shift selection in direction your looking.  
-**/res select vert** - expand selection from sky to bedrock.  
-**/res select sky** - expand selection to sky.  
-**/res select bedrock** - expand selection to bedrock.  
-**/res select worldedit** - use an area defined by WorldEdit.  
-**/res select coords** - shows selected coordinates.   
-**/res select residence** - selects residence you currently are in. 
+## **选择指令**  
+**/res select** [_x y z_] - 选择要保护的长方体区域，使用选择工具（默认为木斧）或指定由你站着的位置的X，Y和Z点作为距中心点的区域选择。栗子: **/res select 10 5 10** 将会选择一个 宽21  x 高11  x 长21 的领地，也就说是说两倍你的选择的xyz点，再加上你现在站着的那一格，所以就是10x2+1 5x2+1 10x2+1,也就是 21x11x21的大小。
+**/res select chunk** - 选择整个区块进行保护。
+**/res select auto** - 启动自动选择过程。  
+**/res select expand** [_amount_] - 按照您的朝向来选择 
+**/res select size** - 显示已选择区域的价值
+**/res select shift** [_amount_] - 向您的朝向移动您的区域  
+**/res select vert** - 将选择范围从天空扩展到基岩。
+**/res select sky** - 将选择范围扩展到天空。 
+**/res select bedrock** - 扩展基岩的选择。  
+**/res select worldedit** - 使用WorldEdit来选择区域  
+**/res select coords** - 显示选定的坐标。   
+**/res select residence** - 选择您目前所在的领地
 
-## **Creation Commands**  
-**/res create** [_ResidenceName_] - create a residence. Use after you have selected the starting [x y z] and ending [x y z] points with the selection tool or /res select [x y z] command.  
-**/res area** [_add_/_remove_/_replace_] [_areaID_] - Add or remove areas to the residence. These can overlap with areas of the same residence.  
-**/res auto** [_ResidenceName_] [_radius_] - Creates a residence using the maximum allowable settings from the groups.yml file for MaxEastWest, MaxNorthSouth, MaxUpDown and MaxHeight values as the size of the residence.  
-**/res remove** [_ResidenceName_] - remove a residence by name.  
-**/res removeall** - remove all your residences.  
-**/res setmain** [_ResidenceName_] - sets the residence to be the prefix of your chat indicating your main residence. NOTE. This feature should be enabled in config file under **Optimizations -> GlobalChat -> Enabled** section.  
-**/res subzone** [_SubZoneName_] - create a subzone in your residence. You must be the owner to do this.  
+## **创建指令**  
+**/res create** [_领地名_] - 创建一个领地。使用选择工具或/res选择[x y z]指令来选择起始[x y z]点和结束[x y z]点后使用。 
+**/res area** [_add_/_remove_/_replace_] [_areaID_] - 添加或删除领地区域。这些可以与同一个领地区域重叠。 
+**/res auto** [_ResidenceName_] [_radius_] -  使用groups.yml文件中的最大允许设置创建领地，MaxEastWest，MaxNorthSouth，MaxUpDown和MaxHeight所设置的值来作为住宅的大小。
+**/res remove** [_ResidenceName_] - 按名称来删除领地.  
+**/res removeall** -删除你所有的领地.  
+**/res setmain** [_ResidenceName_] - 将领地设置为聊天的前缀，表明您的主要领地。注意。应在** Optimizations - > GlobalChat - > Enabled **部分的配置文件中来启用此功能。
+**/res subzone** [_SubZoneName_] - 为您的领地创建一个子领地，您必须是领地的所有者才可以执行此操作。
 
-## **Info Commands**  
-**/res area list** [_residence_] - list areas within a residence.  
-**/res area listall** [_residence_] - list areas and their coordinates for a residence.  
-**/res current** - show residence you're currently in (since 2.3.3).  
-**/res info**  - get info on a residence, leave off to view info on the one your standing in.  When standing in residence that include subzones, "Subzones in residence: ## (##)" will appear at the bottom.  This indicates how many subzones are in the residence and the (##) provides multilevel subzone counts.
-**/res list** - list residences you own.  
-**/res listall** - list all residences.  
-**/res limits** - list all important limitations.  
-**/res sublist** [_residence_] - list all subzones and their owners in current residence.  When standing in residence, the name does not need to be provided.  To page forward or back, use the Prev & Next links at the bottom.  Subzones are clickable to teleport player directly by clicking on the name in the results.  
-**/res tool** - this provides the player with what the selection tool is to use for the plugin when marking the primary and secondary positions.  Two lines will be returned:  
-**- Selection Tool:** WOOD_HOE (or some other tool)  
-**- Info Tool:** STRING  This doesn't add any value to a player, if anything perhaps change it to Block ID: #0290. The # associated with the tool itself.  
-**/res version** - list plugin version information.  
+## **信息指令**  
+**/res area list** [_residence_] - 列出领地区域
+**/res area listall** [_residence_] - 列出领地区域以及其坐标
+**/res current** - 显示你目前所在的领地 (从插件版本 2.3.3 开始).  
+**/res info**  - 获取领地信息，留下来查看您所领地的信息。当您居住在包含子领地的领地时，“子领地：##（##）”将出现在底部。这表示领地中有多少个子领地，（##）提供多级子领地计数。
+**/res list** - 列出您所拥有的领地  
+**/res listall** - 列出所有领地
+**/res limits** - 列出所有重要限制  
+**/res sublist** [_residence_] - 列出当前领地的子领地及其所有者。在领地内时，不需要提供领地名。要向前或向后翻页，请使用底部的上一页和下一页。通过单击结果中的名称，可以单击子领地直接传送玩家。
+**/res tool** -  这为玩家提供了在标记起始和结束位置时选择工具用于领地插件。将返回两行：
+**- 选择工具:** WOOD_HOE (或一些其他的工具)  
+**- 休息工具:** STRING  这不会给玩家增加任何值, 如果有什么可以改变方块ID: #0290. The # associated with the tool itself.  与工具本身有关
+**/res version** - 列出插件版本信息。  
 
-## **Utility Commands**  
-**/res command** [_ResidenceName_] [_allow/block/list_] - another level of security to either allow or block the use of commands being used in a residence. Using the **/res command list** will show all commands allowed or blocked for the residence.  Seems that using **/res command list** is what needs to be typed to get the list.  That doesn't follow the parameters above or enable players to check commands on another residence without actually being there.  There is also no remove option which would be needed and validation shouldn't allow and block the same command (it currently does).  Having an option to see what commands are being validate against would be a bonus.  
-**/res compass** [_ResidenceName_] - sets the compass to point to the residence.  If you are holding the compass, it will direct you back to your residence?  Or is this doing something completely different?    
-**/res current** - tells you which residence you are standing in.  Similar to the **/res info**, but this only displays "You are standing in Residence MyResidenceName".  
-**/res confirm** - this is used where some actions require a confirmation/approval to continue.  Very similar to if you delete a file in a computer, it will prompt you to confirm you want to delete it as the action cannot be reversed.  
-**/res expand** [_amount_] - Expands existing residence you are standing in the direction you are facing by specified amount.  The same works for **/res select expand** [_amount_]  For multiple pages, click on Prev Page or Next Page.  
-**/res contract** [_amount_] - Contracts existing residence you are standing in the direction you are facing by specified amount.  The same works for **/res select contract** [_amount_]  For multiple pages, click on Prev Page or Next Page. To teleport to a subzone, hover over name and click.  
+## **实用指令**  
+**/res command** [_ResidenceName_] [_allow/block/list_] - 允许或阻止使用领地中使用的命令的另一个安全级别。 使用 **/res command list** 指令将显示领地允许或阻止的所有命令。貌似需要使用 **/res command list** 指令以获取列表。这不遵循上面的参数或使玩家能够检查另一个领地的命令而不实际存在。还没有需要的删除选项，验证不应该允许和阻止相同的命令（但他目前有）。有一个选项来查看正在验证的命令将会是一个奖励。  
+**/res compass** [_ResidenceName_] - 将指南针设置为指向领地。如果你拿着指南针，它会引导你回到你的领地？或者这是完全不同的做法？我也不确定？  
+**/res current** - 告诉你你所居住的领地。  跟 **/res info** 差不多, 但是这只显示 "你目前所在的领地的领地名".  
+**/res confirm** - 用于某些操作需要确认/批准才能继续的情况。与删除计算机中的文件非常相似（你要删除你计算机内的1TB种子吗？(Y/N))，它会提示您确定要删除它，因为操作无法撤消。
+**/res expand** [_amount_] - 使用现有的领地向您所面向的方向按照指定金额扩展领地。同样适用于多个页面的 **/res select expand** [_amount_] , 点击上一页或者下一页来换页.  
+**/res contract** [_amount_] - 按照指定金额合同现有领地。同样适用于 **/res select contract** [_amount_]  For multiple pages, click on Prev Page or Next Page. To teleport to a subzone, hover over name and click.  
 **/res default** [_residence_] - Restores residence to default flags.  
 **/res gui** - this is similar to pressing escape on some keyboards to close the chat window showing the commands you may have entered previously.  Not all operating systems recognize pressing an Esc button on a keyboard.  This command helps in this scenario.  
 **/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
