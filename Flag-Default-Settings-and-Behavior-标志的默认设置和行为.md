@@ -52,19 +52,19 @@
 <td align="left"><b>beacon</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows interaction with a beacon</td>
+<td align="left">允许与信标交互</td>
 </tr>
 <tr>
 <td align="left"><b>bed</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of a bed (sleep)</td>
+<td align="left">允许使用床(睡觉)</td>
 </tr>
 <tr>
 <td align="left"><b>brew</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows using a brewing stand</td>
+<td align="left">允许使用酿造台</td>
 </tr>
 <tr>
 <td align="left"><b>bucket</b></td>
