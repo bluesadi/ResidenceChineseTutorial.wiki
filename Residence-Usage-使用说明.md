@@ -66,65 +66,66 @@
 **/res unstuck** - 当你无法移动时，将你移到你所在的领地之外。
   
   
-## **Chat Commands**  
-Chat channels are private chat sessions that only those who join "that channel" can see/reply to messages in them.  All users not in the chat channel will not be part of the conversations.  
-**/res rc** [_ResidenceName_] - Joins current or defined residence chat channel.  
-**/res rc leave** - Leaves the current residence chat channel.  
-**/res rc setcolor** [_ColorCode_] - Sets residence chat channel text color.  
-**/res rc setprefix** [_NewName_] - Sets residence chat channel prefix.  
-**/res rc kick** [_PlayerName_] - Kicks a player from the channel.    
+## **聊天指令**  
+聊天频道是私人聊天会话，只有加入“该频道”的人才能看到/回复其中的消息。 不在聊天频道中的所有用户都看不到对话。
+**/res rc** [_ResidenceName_] - 加入当前或者是其他领地的聊天频道 
+**/res rc leave** - 离开当前的领地聊天频道
+**/res rc setcolor** [_ColorCode_] - 设置领地内聊天频道的文本颜色 
+**/res rc setprefix** [_NewName_] - 设置领地聊天频道的前缀
+**/res rc kick** [_PlayerName_] - 把玩家踢出领地聊天频道    
 
-## **Market / Economy Commands**  
-**/res lease** [_renew_/_cost_] [_residence_] - renew / show cost of renewing a residence. Cost only applies if using iConomy.  
-**/res market list** - view the list of residences for sale.  
-**/res market info** [_residence_] - view info on a residence for sale.  
-**/res market sell** [_residence_] [_amount_] - put up a residence for sale.  
-**/res market unsell** [_residence_] - stop selling a residence.  
-**/res market buy** [_residence_] - buy a residence previously added to the sell list.  
-**/res market rentable** [_residence_] [_cost_] [_days_] **repeat:** [_t_/_f_] - Make a residence rentable for [days] number of days at a time, at [_cost_] for that time period. If **repeat:t**, the residence will be rentable again automatically at the expire of the current renter.  
-**/res market rent** [_residence_] **repeat:**[_t_/_f_] - rent a residence, if repeat is true the residence will be re-rented upon expire automatically as long as the owner has **repeat:t** for the rentable.  
-**/res market release** [_residence_] - remove a residence from rent or rentable status.  
+## **市场 / 经济 指令**  
+**/res lease** [_renew_/_cost_] [_residence_] - 更新/显示续订领地费用。 成本设定将只适用于iConomy插件。
+**/res market list** - 查看待售的领地列表
+**/res market info** [_residence_] - 查看待售领地的信息  
+**/res market sell** [_residence_] [_amount_] - 出售领地
+**/res market unsell** [_residence_] - 停止出售领地  
+**/res market buy** [_residence_] - 购买之前添加到购物清单中的领地  
+**/res market rentable** [_residence_] [_cost_] [_days_] **repeat:** [_t_/_f_] - 使用[_费用_]时以[_天_]为单位进行领地租赁
+**/res market rent** [_residence_] **repeat:**[_t_/_f_] - 租一个领地，当设置为"true"时，领地将会在租赁者到期时自动重新出租
+**/res market release** [_residence_] - 将领地从正在出租或者可出租状态中移除
   
   
-## **Shop Commands**
-**/res shop** - displays the list of Shop commands used to create, like and vote on shops.  This provides a listing of "approved" shopping areas within the world making them more visible than just a sign.  
-**/res shop list** - view a list of approved shops in the world.  
-**/res shop createboard** [_Place_]w- creates a Shop Board where all shops can be listed.  
-**/res shop vote** [_ResidenceName_] [_Amount_] - allows players to vote 1-10 on the popularity or approval rating of the shop.  
-**/res shop like** [_ResidenceName_] - allows players to "like" a shop.  Similar to liking a post on a social site.  
-**/res shop votes** [_ResidenceName_] [_PageNumber_] - displays all the votes for a residence with paging available if more than one page exists.  
-**/res shop likes** [_ResidenceName_] [_PageNumber_] - displays all the likes for a residence with paging available if more than one page exists.  
-**/res shop setdesc** [_Text_] - sets a text message/description for a Shop.  Color code is supported and multi-lines (use /n for a new line).  
+## **商店指令**
+**/res shop** - 显示用于创建，商店和投票的商店命令列表。这提供了世界范围内“已批准”购物区的列表，使其比仅仅的一个标志更明显。
+**/res shop list** - 查看世界中已批准的商店列表。 
+**/res shop createboard** [_Place_]w- 创建一个商店列表板，可以列出所有商店。
+**/res shop vote** [_ResidenceName_] [_Amount_] - 允许玩家在商店的受欢迎程度或支持率上投出1-10的票数。 
+**/res shop like** [_ResidenceName_] - 允许玩家“Like”一家商店。类似于在QQ空间给喜欢的说说点赞。
+**/res shop votes** [_ResidenceName_] [_PageNumber_] - 如果存在多个页面，则显示可用分页的领地的所有投票。 
+**/res shop likes** [_ResidenceName_] [_PageNumber_] - 如果存在多个页面，则显示所有可用分页的领地。
+**/res shop setdesc** [_Text_] - 为商店设置文字信息/说明。支持颜色代码和多行（使用 /n 表示新行）。
   
   
 ## **Residence Bank Commands**
-**/res bank** [_deposit/withdrawal_] [_ResidenceName_] [_Amount_] - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true.  
-**/res resbank** [_deposit/withdrawal_] [_Amount_]  - deposits or withdraws money of a Residence Bank.  The residence must have the **bank** flag set to true and you must be standing in the residence.  
+**/res bank** [_deposit/withdrawal_] [_ResidenceName_] [_Amount_] - 存入或取出领地银行的款项。 住所必须将 ** bank ** 标志设置为"true"。
+**/res resbank** [_deposit/withdrawal_] [_Amount_]  - 存入或取出领地银行的款项。 住所必须将** bank **标志设置为"true"，您必须站在领地内。
   
   
-## **Admin Commands**  
-**/resadmin lease set** [_residence_] [_#days_/_infinite_] - sets a lease on a residence to expire in # days or to never expire.  
-**/resadmin removeall** [_player_] - remove all residences owned by a player.  
-**/resadmin setowner** [_residence_] [_player_] - change a residences owner to another player.  
-**/resadmin server** [_residence_] - set a Residence to server owned.  
-**/resadmin signupdate** - this command updates signs (sign update), not (signup date). This effects only market signs.  
-**/resload** - Loads the residence plugin. NOTE Any changes in res.yml will not be overwritten. Use this setting if you recently added/changed res.yml and want to push the changes to the server.  
-**/resreload** - Reloads the residence plugin. NOTE Will overwrite any changes in the res.yml to the settings originally loaded with the plugin/server. Do not use if you added/changed anything in res.yml. Use **/resload** instead.  
-**/resworld remove** [_world_] - Removes every residence in a world. NOTE: Be very careful with this as it will remove all residences saved in the specified world and CANNOT be undone.  
+## **管理员指令**  
+**/resadmin lease set** [_residence_] [_#days_/_infinite_] - 设置领地租约在＃天到期或永不过期(则是infinite)。
+**/resadmin removeall** [_player_] - 删除玩家拥有的所有领地。
+**/resadmin setowner** [_residence_] [_player_] - 将领地所有者更改为其他玩家。
+**/resadmin server** [_residence_] - 将领地设置为服务器所有。
+**/resadmin signupdate** - 此命令更新标志（标志更新），而不是（注册日期）。这个只在市场上有效。
+**/resload** - 加载领地插件。注意res.yml中的任何更改都不会被覆盖。如果您最近添加/更改了res.yml并希望将更改推送到服务器，请使用该指令。
+**/resreload** - 重新加载住宅插件。注意将覆盖res.yml中的任何更改为最初使用插件/服务器加载的设置。如果您在res.yml中添加/更改了任何内容，请不要使用该指令。请改用** / resload **指令。
+**/resworld remove** [_world_] - 删除世界上的每个领地。注意：请务必小心，因为它将删除在指定世界中保存的所有领地·，并且无法撤消。无法撤销！无法撤销！（重要的事情说三遍）
+
 
 ## **Console Commands**
-**res listall -a** - Provides a complete listing of all residences without pagination. Note: If your world has thousands of residences, it could cause slight lag until the list completes.  
-**res listall** - provides a complete listing of all residences with pagination.  In game, there will be six (6) residences per page and in console, there will be twenty (20) residences per page.  Each will show Page # of ### at the top of each page.  
-**res removeworld [_WorldName_] - removes all residences from defined world.  
+**res listall -a** - 提供所有没有分页的领地的完整列表。 注意：如果您的世界有数千个领地，那么在列表完成之前可能会导致轻微延迟、卡顿。
+**res listall** - 提供所有具有分页的领地的完整列表。 在游戏中，每页将有六（6）个领地，在控制台中，每页将有二十（20）个领地。 每个页面都会在每个页面的顶部显示你目前所在###页。
+**res removeworld [_WorldName_] - 从定义的世界中移除所有领地。 
+
   
+## **区域指令**  
+区域命令用于标记领地的部分并命名它们。 例如，如果您有一个包含多个项目的Super Store(超级商店)，您可以创建名为SuperStore的领地，并使用** /res area add SuperStore FoodDept **来显示食品部门在住所内的位置。
+您必须首先为**added**或**replaced**的区域选择主坐标和辅助坐标。 您需要在住宅区内创建区域。
   
-## **Area Commands**  
-Area commands are used to mark sections of a residence and name them.  For example, if you have a Super Store with multiple departments, you could create the residence named SuperStore and use the **/res area add SuperStore FoodDept** to show where the food department is within the residence.  
-You must first select the Primary and Secondary coordinates for the area being **added **or **replaced**.  You are charged for creating areas within a residence.  
-  
-**/res area add** [_ResidenceName_] [_AreaName_] - adds an area to the residence.  Cannot overlap more than one residence.  
-**/res area list** [_ResidenceName_] [_PageNumber_] - lists all area names for the residence.  Paging is available if more than 6 areas are defined.  
-**/res area listall** [_ResidenceName_] [_PageNumber_] - lists all Area Names, coordinates and size for the residence.  Paging is available if more than 6 areas are define.  
-**/res area remove** [_ResidenceName_] [_AreaName_] - removes/deletes an Area Name from the residence.  
-**/res renamearea** [_ResidenceName_] [_oldAreaName_] [_newAreaName_] - renames an existing area of a residence to a new name.  
-**/res area replace** [_ResidenceName_] [_AreaName_] - replaces an existing Area Name with a new Area Name for the new coordinates.  
+**/res area add** [_ResidenceName_] [_AreaName_] - 为住宅领地一个子领地。 不能重叠多个领地。
+**/res area list** [_ResidenceName_] [_PageNumber_] - 列出领地的所有区域名称。 如果定义了超过6个子领地，则可以使用分页。
+**/res area listall** [_ResidenceName_] [_PageNumber_] - 列出领地的所有子领地名称，坐标和大小。 如果定义了超过6个区域，则可以使用分页。
+**/res area remove** [_ResidenceName_] [_AreaName_] - 从领地内移除/删除子领地名称。
+**/res renamearea** [_ResidenceName_] [_oldAreaName_] [_newAreaName_] - 将领地的现有的子领地重命名为新名称。
+**/res area replace** [_ResidenceName_] [_AreaName_] - 用新坐标替换现有的子领地名称。
