@@ -2,7 +2,7 @@
 
 欢迎您来到领地插件的wiki百科~
 
-快速导航到你想了解的地方： [指令](https://github.com/bluesadi/ResidenceChineseTutorial/wiki/Commands-%E6%8C%87%E4%BB%A4) | [创建、保护与修改](https://github.com/bluesadi/ResidenceChineseTutorial/wiki/Creating,-Protecting-and-Modifying-%E5%88%9B%E5%BB%BA%E3%80%81%E4%BF%9D%E6%8A%A4%E5%92%8C%E4%BF%AE%E6%94%B9)
+快速导航到你想了解的地方： [指令](https://github.com/bluesadi/ResidenceChineseTutorial/wiki/指令-Commands) | [创建、保护与修改](https://github.com/bluesadi/ResidenceChineseTutorial/wiki/Creating,-Protecting-and-Modifying-%E5%88%9B%E5%BB%BA%E3%80%81%E4%BF%9D%E6%8A%A4%E5%92%8C%E4%BF%AE%E6%94%B9)
 
 **关于领地插件：**
 领地插件(Residence)跟其他大多数的保护类插件的不同在于我们的领地插件可以让玩家自行创建领地并用来保护自己的家，而不用去劳烦服务器内的OP（管理员）们。而且领地插件还支持更多不同的保护类型，比如不让其他玩家踏足于您的领地中。而且这些保护类型都可以由服务器的所有者来配置，并由服务器中的OP(管理员)们共同管理！
@@ -41,4 +41,3 @@
 * 游戏内的帮助以及命令的说明(help)
 
 阅读此wiki后如果您需要更多的帮助,请您在与领地插件连接的spigot论坛中发布您的问题。
-
