@@ -94,7 +94,7 @@
 <td align="left"><b>burn</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows mobs to catch on fire in a residence - if firespread is also enabled, a residence could burn and be destroyed</td>
+<td align="left">允许怪物生成火焰 - 如果你还启用了火焰扩张，你接下来看到的可能就是你领地的一片火海景象....</td>
 </tr>
 <tr>
 <td align="left"><b>button</b></td>
@@ -436,210 +436,210 @@
 <td align="left"><b>nmonsters</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">允许野生怪物在领地内生成<b>???what are natural monsters???</b></td>
+<td align="left">允许野生怪物在领地内生成</td>
 </tr>
 <tr>
 <td align="left"><b>nodurability</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to keep item durability in a residence</td>
+<td align="left">允许玩家在领地中的物品耐久性不减</td>
 </tr>
 <tr>
 <td align="left"><b>nofly</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to fly in residence - requires fly permission enabled on server</td>
+<td align="left">允许玩家在领地内飞行 - 前提是服务器必须给予了玩家fly权限</td>
 </tr>
 <tr>
 <td align="left"><b>nomobs</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows monsters to enter a residence</td>
+<td align="left">允许怪物从外部进入领地</td>
 </tr>
 <tr>
 <td align="left"><b>note</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to use note blocks in a residence</td>
+<td align="left">允许玩家在领地内使用音符方块</td>
 </tr>
 <tr>
 <td align="left"><b>overridepvp</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows overriding PVP if any plugin uses PVP protection</td>
+<td align="left">如果你拥有pvp保护插件，则允许覆盖pvp标志</td>
 </tr>
 <tr>
 <td align="left"><b>piston</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of pistons in a residence - if pistonprotection flag is set to false, pistons will not work properly</td>
+<td align="left">允许玩家在领地中使用活塞 - 如果piston标志设置为"false"，活塞将无法使用。</td>
 </tr>
 <tr>
 <td align="left"><b>pistonprotection</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">enables pistons to move blocks in or out of a residence - also requires piston flag</td>
+<td align="left">使活塞可以将方块移入或者移出领地- 当然，需要piston标志设置为"true"</td>
 </tr>
 <tr>
 <td align="left"><b>place</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows placing blocks, overrides the build flag if build is set to false</td>
+<td align="left">允许放置方块, 如果build标志设置为"false",则会覆盖build标志。</td>
 </tr>
 <tr>
 <td align="left"><b>pressure</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of pressure plates in a residence</td>
+<td align="left">允许在领地中使用压力板</td>
 </tr>
 <tr>
 <td align="left"><b>pvp</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows PVP in a residence - requires PVP to be enabled on server</td>
+<td align="left">允许领地内PVP - 需要服务器开启pvp权限</td>
 </tr>
 <tr>
 <td align="left"><b>rain</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">sets weather to rainy in a residence and not changing the entire world weather setting</td>
+<td align="left">将领地内的天气设置为雨天，但是不会更改整个世界的天气设置</td>
 </tr>
 <tr>
 <td align="left"><b>redstone</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of levers, diodes, buttons, pressure plates and note flags - automatically adds the additional flags</td>
+<td align="left">允许使用拉杆, 中继器, 按钮, 压力板以及音符方块的标志 - 将会自动添加额外的标志</td>
 </tr>
 <tr>
 <td align="left"><b>respawn</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows automatically respawning a player in a residence when they die there</td>
+<td align="left">当玩家在领地内死亡后，允许玩家自动重生在领地内</td>
 </tr>
 <tr>
 <td align="left"><b>riding</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows riding a horse in a residence</td>
+<td align="left">允许玩家在领地内骑马</td>
 </tr>
 <tr>
 <td align="left"><b>sanimals</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of spawners and egg animal spawning in a residence</td>
+<td align="left">允许在领地内使用刷怪笼和动物蛋</td>
 </tr>
 <tr>
 <td align="left"><b>shear</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to shear sheep in a residence</td>
+<td align="left">允许玩家在领地内剪羊毛</td>
 </tr>
 <tr>
 <td align="left"><b>shop</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">adds residence to special residence shop list - use <b>/res shop list</b> command</td>
+<td align="left">添加领地到特殊的领地商店列表 - 使用 <b>/res shop list</b> 指令</td>
 </tr>
 <tr>
 <td align="left"><b>smonsters</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of spawners and egg monster spawning in a residence</td>
+<td align="left">允许在领地中使用刷怪笼和怪物蛋</td>
 </tr>
 <tr>
 <td align="left"><b>snowball</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to be knocked backwards when hit by a snowball</td>
+<td align="left">允许玩家被雪球击中后出现击退效果</td>
 </tr>
 <tr>
 <td align="left"><b>snowtrail</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to see snowman snow trails</td>
+<td align="left">允许玩家看到雪人生成的雪道</td>
 </tr>
 <tr>
 <td align="left"><b>spread</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows block spreading (vines, grass, weeds, etc.)</td>
+<td align="left">允许方块蔓延（比如藤蔓、草、杂草等）</td>
 </tr>
 <tr>
 <td align="left"><b>subzone</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to create subzones in a residence</td>
+<td align="left">允许玩家在领地内创建子领地</td>
 </tr>
 <tr>
 <td align="left"><b>sun</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">sets weather to sunny in residence and not changing the entire world weather setting</td>
+<td align="left">将领地内的天气设置为晴天，但不会更改整个世界的天气设置</td>
 </tr>
 <tr>
 <td align="left"><b>table</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to use workbenches (crafting tables)</td>
+<td align="left">允许玩家使用工作台</td>
 </tr>
 <tr>
 <td align="left"><b>tnt</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows tnt explosions in a residence - use with explode flag set to false to not cause damage</td>
+<td align="left">允许领地内的TNT爆炸 - 将explode标志设置为"false"的时候将不会有爆炸损毁</td>
 </tr>
 <tr>
 <td align="left"><b>tp</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows teleporting to a residence</td>
+<td align="left">允许传送到领地（这个很重要，如果设置为false或者默认情况，玩家将不能以任何方法传送到领地内[比如warp,tpa...]）</td>
 </tr>
 <tr>
 <td align="left"><b>trade</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to trade with villagers in residence</td>
+<td align="left">允许玩家在领地内与村民交♂易</td>
 </tr>
 <tr>
 <td align="left"><b>trample</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows crops to be trampled/destroyed in a residence</td>
+<td align="left">允许领地内的庄稼被践踏、踩毁</td>
 </tr>
 <tr>
 <td align="left"><b>trusted</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows the use of build, use, move, container and tp flags with one flag - automatically adds the additional flags</td>
+<td align="left">允许以下所有标志 build， use, move, container 和 tp 标志 - 自动添加其他标志</td>
 </tr>
 <tr>
 <td align="left"><b>use</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to interact with doors, levers, buttons, pressure plates and trap doors in a residence</td>
+<td align="left">允许玩家与领地中的门、拉杆、按钮、压力板、活板门进行交互</td>
 </tr>
 <tr>
 <td align="left"><b>vehicledestroy</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to destroy a vehicle in a residence <b>???what vehicles are we talking about???</b></td>
+<td align="left">允许玩家摧毁领地中的载具 <b>???我们说的是啥载具???</b></td>
 </tr>
 <tr>
 <td align="left"><b>waterflow</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows only water to flow in a residence - overrides flow flag setting</td>
+<td align="left">只允许水流入领地内 - 将会覆盖flow标志</td>
 </tr>
 <tr>
 <td align="left"><b>wspeed1</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to walk at speeds of .25 in a residence</td>
+<td align="left">允许玩家在领地内以0.25的速度行走</td>
 </tr>
 <tr>
 <td align="left"><b>wspeed2</b></td>
 <td align="center">开启</td>
 <td align="center">开启或移除</td>
-<td align="left">allows players to walk at speeds of 1.0 in a residence</td>
+<td align="left">允许玩家在领地内以1.0的速度行走</td>
 </tr>
 </table>
