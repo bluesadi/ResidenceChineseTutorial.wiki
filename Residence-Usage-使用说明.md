@@ -48,22 +48,22 @@
 **/res current** - 告诉你你所居住的领地。  跟 **/res info** 差不多, 但是这只显示 "你目前所在的领地的领地名".  
 **/res confirm** - 用于某些操作需要确认/批准才能继续的情况。与删除计算机中的文件非常相似（你要删除你计算机内的1TB种子吗？(Y/N))，它会提示您确定要删除它，因为操作无法撤消。
 **/res expand** [_amount_] - 使用现有的领地向您所面向的方向按照指定金额扩展领地。同样适用于多个页面的 **/res select expand** [_amount_] , 点击上一页或者下一页来换页.  
-**/res contract** [_amount_] - 按照指定金额合同现有领地。同样适用于 **/res select contract** [_amount_]  For multiple pages, click on Prev Page or Next Page. To teleport to a subzone, hover over name and click.  
-**/res default** [_residence_] - Restores residence to default flags.  
-**/res gui** - this is similar to pressing escape on some keyboards to close the chat window showing the commands you may have entered previously.  Not all operating systems recognize pressing an Esc button on a keyboard.  This command helps in this scenario.  
-**/res give** [_residence_] [_player_] - Gives residence to another player. Player must be online and you have to own the residence.  
-**/res material** [_Material_] - this doesn't appear to do anything but return "Invalid Material...".  If there is a specific type of material this works for, we need to provide a list to show it, or explain better what this is used for and why.  
-**/res message** [_residence_] [_enter_/_leave_] [_message_] - sets a enter or leave area message. You can omit the [_residence_] argument if you are standing in it.  
-**/res message** [_residence_] **remove** [_enter_/_leave_] - removes a enter or leave message.  
-**/res mirror** [_source_] [_target_] - mirrors permissions from one residence to another. You must be owner of both to do this.  
-**/res rename** [_OldName_] [_NewName_] - Rename a residence. For subzones, OldName must the full name (parent.subzone), while NewName is only the new name.  
-**/res renamearea** [_residence_] [_OldName_] [_NewName_] - Rename a physical area attached to a residence.  
-**/res show [_ResidenceName_] - will show a visual effect outlining the residence provided.  If standing in the residence, the _ResidenceName_ is not required.  
-**/res signconvert** - this will attempt to convert the saved sign data from 3rd party plugins.  I'm not sure what the usage is here or an example of when/why someone needs to use this command.  
-**/res tp** [_residence_] - teleport to a residence location. Use **/res tpset** first to set the tp location for players to go to.  
-**/res tpconfirm** - teleports the player to a residence when teleportation is not safe to do so.   
-**/res tpset** - set the exact teleport location in your residence including where you are facing.  
-**/res unstuck** - moves you outside the protected area your in when you are unable to move.  
+**/res contract** [_amount_] - 按照指定金额合同现有领地。同样对于多个页面适用于 **/res select contract** [_amount_],请单击上一页或下一页。要传送到子领地，请将鼠标悬停在名称上并单击。
+**/res default** [_residence_] - 将领地恢复为默认标志  
+**/res gui** - 这类似于在某些键盘上按下escape以关闭聊天窗口，显示您之前输入的命令。并非所有操作系统都能识别按下键盘上的Esc按钮。此命令有助于此方案。
+**/res give** [_residence_] [_player_] - 将一个领地给予另外一个玩家。玩家必须在线，您必须拥有该领地。
+**/res material** [_Material_] - 这似乎没有啥卵用，只返回“无效的材料......”。如果有适用的特定类型的材料，我们需要提供一个列表来显示它，或者更好地解释它的用途和原因。  
+**/res message** [_residence_] [_enter_/_leave_] [_message_] - 设置进入或离开领地消息。如果您站在领地中，可以省略[_residence_]参数。
+**/res message** [_residence_] **remove** [_enter_/_leave_] - 删除进入或离开消息。
+**/res mirror** [_source_] [_target_] - 从一个领地镜像复制到另一个领地的权限。您必须是两个领地的所有者才能执行此操作。
+**/res rename** [_OldName_] [_NewName_] - 重命名领地。如果是子领地，OldName必须是全名（parent.subzone），而NewName只是新名称
+**/res renamearea** [_residence_] [_OldName_] [_NewName_] - 重命名附属于领地的物理区域。
+**/res show [_ResidenceName_] - 将显示概述所提供领地的视觉效果。如果站在领地内，则不需要_ResidenceName_。  
+**/res signconvert** - 这将尝试从第三方插件转换保存的标志数据。我不确定这里的用法是什么，或者是什么时候/为什么有人需要使用这个命令的例子。
+**/res tp** [_residence_] - 传送到领地。首先使用 ** /res tpset ** 设置玩家将要TP位置。
+**/res tpconfirm** -  当传送点不安全时，将玩家传送到领地。
+**/res tpset** - 设置您领地的确切传送位置，包括您所面对的位置。 
+**/res unstuck** - 当你无法移动时，将你移到你所在的领地之外。
   
   
 ## **Chat Commands**  
