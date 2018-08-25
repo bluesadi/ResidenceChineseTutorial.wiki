@@ -19,7 +19,7 @@
 * 以下是有关领地标志(flag)的一些介绍。
 * 用棕色标记的条目仅适用于领地，不适用于玩家。
 * 除非另有说明，所有的flag的默认值为true。
-* 完整标志列表请查看:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/Flags-and-Commands-%E6%A0%87%E5%BF%97%E5%92%8C%E6%8C%87%E4%BB%A4
+* 完整标志列表请查看:https://github.com/bluesadi/ResidenceChineseTutorial/wiki/标志和指令-Flags-and-Commands
 * \<admin> - 允许或禁止玩家在为领地设置flag。 True =允许，false =不允许。默认为false。该flag仅适用于玩家。
 * \<animals> - 允许或禁止动物生成。 True =允许生成，false =禁止生成。也包括外部命令，例如/spawnmob。动物包括：鸡，牛，猪，羊，狼，兔，马。
 
