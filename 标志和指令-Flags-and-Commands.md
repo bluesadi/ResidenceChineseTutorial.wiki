@@ -12,6 +12,19 @@
 **/res pset [PlayerName] [FlagName] [true/false/remove]** - 设置某玩家的标志。<br/>
 **/res reset [ResidenceName]** - 初始化某个领地的所有标志。当试图初始化一个领地的时候该指令十分有用。<br/>
 **/res set [ResidenceName] [FlagName] [true/false/remove]** - 设置某领地的标志。当指令的发送者正站在一个领地内时，可以省略该指令的[ResidenceName]参数。当config.yml中的GUI选项开启时,直接使用/res set指令打开一个展示了该领地所有标志GUI的GUI界面,可以通过点击特点图标设置标志的值。<br/>
+
+### Predefined Flag List Permission Commands —— 预定义的标志列表权限命令
+本项中的命令定义了创建领地时要使用的列表。 当执行**/res list apply**命令时，具有[PlayerName]或[GroupName]的领地名[ListName]将应用于领地。 **/res list** - 这种不带参数的命令使用时会显示一连串的帮助，列出了所有的可用指令供您选择，从中可以更改对领地，玩家或组的标志(flag)权限的预定义列表!<br/>
+<br/>
+**/res lists add [ListName]** - 创建一个标志权限列表<br/>
+**/res lists remove [ListName]** - 移除一个标志权限列表<br/>
+**/res lists apply [ListName] [ResidenceName]** - 将标志列表应用于现有的领地。这会覆盖与指定列表相同名称的标记设置。<br/>
+**/res lists set [ListName] [FlagName] [true/false/remove]** - 启用/禁用或删除标志列表中的标志<br/>
+**/res lists pset [ListName] [PlayerName] [FlagName] [true/false/remove]** - 启用/禁用或删除标志列表中的玩家标志。<br/>
+**/res lists gset [ListName] [GroupName] [FlagName] [true/false/remove]** 启用/禁用或删除标志列表中的组标志。(“HOVER OVER事件”中显示/res list view错误！） <br/>
+**/res lists view [ListName]** - 康康标记列表中的所有标记权限<br/>
+<br/>
+
 ### Flag Names——标志名称
 设置标志的值为 **true**, 允许该标志对应的动作。<br/>
 设置标志的值为 **false**, 禁止该标志对应的动作。<br/>
